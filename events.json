@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T10:12:33.843757+00:00",
+  "updated_at": "2026-12-04T16:58:32.698250+00:00",
   "events": [
     {
       "name": "Oxum Sec",
@@ -689,7 +689,7 @@
       "category": "Ofensiva & Pesquisa",
       "description": "Conferência internacional com treinamentos, pesquisa, ferramentas e comunidade hacker.",
       "url": "https://blackhatmea.com/",
-      "status": "CONFIRMADO"
+      "status": "ENCERRADO"
     }
   ]
 }
