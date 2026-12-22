@@ -1,0 +1,3167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Be Safe Academy//Cyber Agenda//PT-BR
+X-WR-CALNAME:Cyber Agenda | Be Safe Academy
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:c9d054c76761@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261229
+SUMMARY:idktheCTF 2026
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:http://ctf.idktheflag.sh/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:feccf6c9b399@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+SUMMARY:Operacion Carbon 2026
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Individual. Situação: 
+ divulgado.
+URL:https://operacioncarbon.elhackeretico.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e26d6d0f6fc6@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+SUMMARY:BYPASS CTF 2026–27 Qualifiers
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://unstop.com/o/Yj1aRyi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5065dbc375f7@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261230
+SUMMARY:pothloe CTF 2026
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://pothloe.cc/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8dbd157e8fbf@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261230
+SUMMARY:AutoReply CTF 2026
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Individual. Situação: 
+ divulgado.
+URL:https://autoreplypro.xyz/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52085ecd504f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270101
+SUMMARY:THE FINAL EXPLOIT CTF 2026- QUALIFIERS
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://voidteamjo.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:874088df8e2b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270104
+SUMMARY:GaianSpace Perihelion CTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://gaian.space/ctf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:131d6e2b354d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270108
+SUMMARY:BearcatCTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://bearcatctf.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55b91068e031@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:UofTCTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://ctf.uoftctf.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7b380fa4027@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:New Year CTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:http://ctf-spcs.mf.grsu.by/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e4bf76e9bde@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270117
+SUMMARY:JordanSec CTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://ctf.jordansec.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:068d3cba3603@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Black Owl 2027 - Parcours initié
+LOCATION:Dijon\, França
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://blackowl.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:782b2db3b61b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Entropy CTF
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://ctf.rarebytehub.com/events/entropy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30ab88b0e49c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270121
+SUMMARY:Governance & Security Summit
+LOCATION:Online\, Online
+DESCRIPTION:Governança\, risco e conformidade. Situação: divulgado.
+URL:https://events.m365-summits.de/GovernanceSecuritySummit1920Januar2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92364960a6fc@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270415
+SUMMARY:2027 Embedded Capture the Flag
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Para estudantes. Situaç
+ ão: divulgado.
+URL:https://ectf.mitre.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ec21c9e0dd0@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Intro ao Car Hacking - Como é possivel fazer do carro o seu Joys
+ tick
+LOCATION:Campinas\, SP\, Brasil
+DESCRIPTION:Encontro do Laboratório Hacker de Campinas. Situação: conf
+ irmado.
+URL:https://eventos.lhc.net.br/event/intro-ao-car-hacking-como-e-possivel
+ -fazer-do-carro-o-seu-joystick
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1c402967e732@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:QUESTCON CTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://questcon.ctf7.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcfdb729c748@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:SecurITy Challenge - VianuCTF 2026 Finals
+LOCATION:Bucareste\, Romênia
+DESCRIPTION:Competição de captura de bandeira. Individual. Situação: 
+ divulgado.
+URL:https://vianuhack.club/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f185e880ecad@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+SUMMARY:Cryptography and Machine Learning Winter School
+LOCATION:Milão\, Itália
+DESCRIPTION:Pesquisa e aplicação de criptografia. Situação: divulgado
+ .
+URL:https://bidsa.unibocconi.eu/cryptography-and-machine-learning-2027-wi
+ nter-school
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbf90a28c1b1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270127
+SUMMARY:uASC 2027
+LOCATION:Amsterdã\, Países Baixos
+DESCRIPTION:Microarchitecture Security Conference Situação: divulgado.
+URL:https://uasc.cc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3519d1dd9b0c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270128
+SUMMARY:Rawstrix CTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://rawstrix.com/ctf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:908b5d9472a2@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:eBPF Security Summit Online 2027
+LOCATION:Online\, Online
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://ebpf.io/summit-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca338dd8b4b2@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Code & Compliance 2027
+LOCATION:Bruxelas\, Bélgica
+DESCRIPTION:Governança\, risco e conformidade. Situação: divulgado.
+URL:https://codeandcompliance.orcwg.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d46ebbb9b112@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:DPOday 2027
+LOCATION:Cubo Itaú (Vila Olímpia)\, São Paulo\, SP\, Brasil
+DESCRIPTION:Encontro anual de DPOs e profissionais de privacidade organiz
+ ado pela DPOnet no Dia Internacional da Proteção de Dados\; lote 2 enc
+ errado em 15/12/2026\, consulte o valor atual no site. Situação: confi
+ rmado.
+URL:https://dpoday.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b569ecaafc0@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:HackDay 2027 - Qualifications
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Para estudantes. Situaç
+ ão: divulgado.
+URL:https://hackday.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:671786a8579f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Oxum Hacker Conference 2027
+LOCATION:Espaço Cultural Raul Chaves\, Faculdade de Direito da UFBA (Gra
+ ça)\, Salvador\, BA\, Brasil
+DESCRIPTION:Conferência hacker comunitária e sem fins lucrativos organi
+ zada pela Axé Sec. Situação: confirmado.
+URL:https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1be300e267fb@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Talk - { Hardware Hacking }
+LOCATION:Campinas\, SP\, Brasil
+DESCRIPTION:Encontro do Laboratório Hacker de Campinas. Situação: conf
+ irmado.
+URL:https://eventos.lhc.net.br/event/talk-hardware-hacking
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15ac5cab44ac@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:Insomni'hack 2027
+LOCATION:Ecublens\, Suíça
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://insomnihack.ch/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:86758dd6ba8b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:BITSCTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://ctf.bitskrieg.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c27ecc19bf8@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+SUMMARY:BSides St. Pete
+LOCATION:St. Petersburg\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:http://bsidesstpete.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:570f228c824c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:CactusCon 15
+LOCATION:Mesa\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://www.cactuscon.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55e2d289a1be@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:DistrictCon
+LOCATION:Washington\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://www.districtcon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff688d9b39f8@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:Bangalore 2027 FIRST Technical Colloquium
+LOCATION:Bangalore\, Índia
+DESCRIPTION:Resposta a incidentes\, inteligência de ameaças e defesa. S
+ ituação: confirmado.
+URL:https://www.first.org/events/colloquia/bangalore2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5933d850daba@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:BSidesICSTampa
+LOCATION:A definir\, A definir
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsidesicstampa/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e3e999096c0@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:FC 2027
+LOCATION:Barbados\, Barbados
+DESCRIPTION:Financial Cryptography and Data Security Situação: divulgad
+ o.
+URL:https://fc27.ifca.ai/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d65061278bf4@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:ITASEC 2027
+LOCATION:Siena\, Itália
+DESCRIPTION:Italian Conference on Cybersecurity Situação: divulgado.
+URL:https://itasec.it/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92e4c832165a@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270212
+SUMMARY:OCSC 2027 + Joint TF-CSIRT Meeting & FIRST Symposium for Europe
+LOCATION:Berlim\, Alemanha
+DESCRIPTION:Resposta a incidentes\, inteligência de ameaças e defesa. S
+ ituação: confirmado.
+URL:https://www.ocsc.info/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46a85da7dad3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:12th Workshop on Advances in Secure Electronic Voting
+LOCATION:Accra Beach Hotel & Spa\, Barbados
+DESCRIPTION:Conferência acadêmica com artigos revisados por pares. Situ
+ ação: divulgado.
+URL:https://fc27.ifca.ai/voting/cfp.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e5ddd122e26@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:WITSA Global AI Summit Rio 2027
+LOCATION:A divulgar\, Rio de Janeiro\, RJ\, Brasil
+DESCRIPTION:Evento geral de TI e inteligência artificial (Assespro-RJ/WI
+ TSA)\, com conteúdo de segurança de TI e resiliência cibernética\; c
+ ongresso principal em 16 e 17/02. Situação: confirmado.
+URL:https://assespro.rio/aisummit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4915cd49938@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:Dia da Internet Segura 2027
+LOCATION:Múltiplas cidades\, Brasil
+DESCRIPTION:Iniciativa de conscientização\, educação e boas práticas
+  de segurança digital. Situação: confirmado.
+URL:https://www.diadainternetsegura.org.br
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d959b709d8a5@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:FOSDEM 2027: Beyond the CRA – Building Secure and Resilient Ope
+ n Source
+LOCATION:Bruxelas\, Bélgica
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://openssf.org/event/fosdem-2027-beyond-the-cra-building-secure-
+ and-resilient-open-source/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d5e198b1380@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Wild West Hackin' Fest @ Mile High 2027
+LOCATION:Denver\, Estados Unidos
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://wildwesthackinfest.com/wild-west-hackin-fest-mile-high-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f8df89e9097@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270221
+SUMMARY:BSides Jacksonville
+LOCATION:Jacksonville\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesjax.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f4432004f80@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:LA CTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://lac.tf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4acc4cb10be2@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:SECCON 15 Open Conference
+LOCATION:Taito-ku\, Japão
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://www.seccon.jp/15/seccon_conference/open_conference_en.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b09b3957308b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:BSides Delhi
+LOCATION:Delhi\, Índia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesdelhi.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f5d43bac83d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:BSidesGalway
+LOCATION:Galway\, Irlanda
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsidesgalway-3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c963abedf72@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:GCC CTF 2027
+LOCATION:Vannes\, A definir
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://ctf.gcc-ensibs.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1b1bdb00bef@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270227
+SUMMARY:Apres-Cyber Slopes Summit 2027
+LOCATION:Park City\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:http://aprescyber.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:641ff6802db9@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Nullcon Goa 2027
+LOCATION:Goa\, Índia
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: data a confirmar.
+URL:https://nullcon.net/event/nullcon-goa-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:defd02ea401c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:BSides Tirol
+LOCATION:Innsbruck\, Áustria
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsides.tirol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:334d46dba04e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:BSides Monterrey
+LOCATION:Monterrey\, México
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesmty.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:021e5ae0f6a3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:EHAX CTF 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://ctf.ehax.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e3b81e4d7c4@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NullOrigin CTF Qualifier 2027: Space Edition
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://cyberhx.com/events/beyond-the-earth
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d7cbf67e8553@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:PKC 2027
+LOCATION:Taipei\, Taiwan
+DESCRIPTION:International Conference on Practice and Theory of Public Key
+  Cryptography Situação: divulgado.
+URL:https://pkc.iacr.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d194fa2a9f71@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Amsterdam 2027 Technical Colloquium
+LOCATION:Amsterdã\, Países Baixos
+DESCRIPTION:Resposta a incidentes\, inteligência de ameaças e defesa. S
+ ituação: confirmado.
+URL:https://www.first.org/events/colloquia/amsterdam2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19b0014bb9f5@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:SecOps Summit 2027
+LOCATION:Centro de Eventos FIERGS\, Porto Alegre\, RS\, Brasil
+DESCRIPTION:Feira de segurança digital e operações de TI\, no Centro d
+ e Eventos da FIERGS. Situação: confirmado.
+URL:https://secopssummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c46965b3db34@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:BSides Mussoorie
+LOCATION:Mussoorie\, Índia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-mussoorie/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed14e777624e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:DEF CON Singapore 2
+LOCATION:Singapura\, Singapura
+DESCRIPTION:Edição asiática da DEF CON. Situação: data a confirmar.
+URL:https://defcon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7087587ed2d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:BSides Seattle
+LOCATION:Seattle\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidesseattle.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ebb688581d7@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:BSidesZagreb 2027
+LOCATION:Zagreb\, Croácia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsideszagreb.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:542618349198@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270310
+SUMMARY:SPAIML 2027
+LOCATION:Washington\, Estados Unidos
+DESCRIPTION:2nd International Workshop on Security and Privacy-Preserving
+  AI/ML Situação: divulgado.
+URL:https://spaiml.com/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85c2eed5eee2@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+SUMMARY:FOSSASIA Summit 2027
+LOCATION:Bangcoc\, Tailândia
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://eventyay.com/fossasia/summit2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:944757047641@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Security Leaders Brasília 2027
+LOCATION:Windsor Plaza Brasília Hotel\, Brasília\, DF\, Brasil
+DESCRIPTION:Edição regional do congresso Security Leaders para líderes
+  de segurança da informação. Situação: confirmado.
+URL:https://securityleaders.com.br/eventos/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f8041b4cf70@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:BSides Réunion
+LOCATION:Saint-Pierre\, Reunião
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides-reunion.re/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e304a8ba877b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:RE//verse 2027
+LOCATION:Orlando\, Estados Unidos
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://re-verse.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b37bcd3c80a8@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:BSides Limburg
+LOCATION:Hasselt\, Bélgica
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsides-limburg.be/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:99cac2ab9206@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270314
+SUMMARY:HackDay 2027 - Finale
+LOCATION:Noisy-le-Grand\, França
+DESCRIPTION:Competição de captura de bandeira. Só para classificados. 
+ Situação: divulgado.
+URL:https://hackday.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d932b0b55e86@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:BSides Helsinki
+LOCATION:Helsinque\, Finlândia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-helsinki/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ca107b2a2d3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:BSides Space Coast
+LOCATION:Melbourne\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesspacecoast.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9812d86aaf05@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:JerseyCTF VII
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://ctf.jerseyctf.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:773e01fa3293@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:KeyCloakCon Europe
+LOCATION:Barcelona\, Espanha
+DESCRIPTION:Identidade\, autenticação e controle de acesso. Situação:
+  divulgado.
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-l
+ ocated-events/keycloakcon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16bea500b365@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Open Source SecurityCon Europe
+LOCATION:Barcelona\, Espanha
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-l
+ ocated-events/open-source-securitycon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9106e45b648@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:BSides Reykjavik
+LOCATION:Reykjavik\, Islândia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesreykjavik.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fbfb885b3673@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:BSides Regina
+LOCATION:Regina\, Canadá
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:http://bsidesregina.ca/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76b1ccf27490@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Febraban SEC 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Fraudes e golpes\, segurança cibernética e bancária no set
+ or financeiro. Quarta edição. Situação: confirmado.
+URL:https://febrabantech.febraban.org.br/febrabansec
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4b6a149ef65d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Conf42 DevSecOps 2027
+LOCATION:Online\, Online
+DESCRIPTION:Segurança de aplicações e desenvolvimento seguro. Situaç
+ ão: divulgado.
+URL:https://www.conf42.com/devsecops2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d591db83e71@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:15th International Conference on Information Security Theory and 
+ Practice
+LOCATION:Gabès\, Tunísia
+DESCRIPTION:Conferência acadêmica com artigos revisados por pares. Situ
+ ação: divulgado.
+URL:https://wistp2027.roc.cnam.fr
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7f67f3b3762@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270321
+SUMMARY:BSides ROC
+LOCATION:Rochester\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesroc.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0ee466848c4@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Entrypoint 2027
+LOCATION:Paris\, França
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://entrypoint.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:018f3df5206b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:BSides Rio de Janeiro 2027
+LOCATION:A divulgar\, Rio de Janeiro\, RJ\, Brasil
+DESCRIPTION:Conferência comunitária com hacking\, trilhas técnicas e n
+ etworking. Situação: confirmado.
+URL:https://bsides.rio.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c5aeb66d45d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Tosconf[7]
+LOCATION:Campinas\, SP\, Brasil
+DESCRIPTION:Encontro do Laboratório Hacker de Campinas. Situação: conf
+ irmado.
+URL:https://eventos.lhc.net.br/event/tosconf7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b7b377ce31b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Undutmaning 2027
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://undutmaning.se/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea7eafa66e9a@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270324
+SUMMARY:ENISA-ERA: Cibersegurança em Ferrovias
+LOCATION:Europa\, União Europeia
+DESCRIPTION:Sexta conferência da ENISA e da Agência Ferroviária da Uni
+ ão Europeia. Situação: confirmado.
+URL:https://www.enisa.europa.eu/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:41ba06ccf20f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270327
+SUMMARY:NDSS 2027
+LOCATION:Seul\, Coreia do Sul
+DESCRIPTION:ISOC Network and Distributed System Security Symposium Situa
+ ção: divulgado.
+URL:https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e58323d15f9@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:QSec 2027
+LOCATION:Seul\, Coreia do Sul
+DESCRIPTION:Quantum Security and Privacy Workshop Situação: divulgado.
+URL:https://khwarizmilab.github.io/qsec/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:df61ccd528c8@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:BSides Lancashire
+LOCATION:Lancashire\, Reino Unido
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-lancashire/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3745cb2ab5f3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270326
+SUMMARY:CypherCon 10 (2027)
+LOCATION:Milwaukee\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://cyphercon.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa3df46f08c0@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270327
+SUMMARY:ISDFS 2027
+LOCATION:San Jose\, Estados Unidos
+DESCRIPTION:International Symposium on Digital Forensics and Security Sit
+ uação: divulgado.
+URL:https://www.isdfs.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b4cebdc943fe@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:BSides Red Rocks
+LOCATION:St. George\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidesredrocks.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:557668033348@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270329
+SUMMARY:BSides Sofia
+LOCATION:Sófia\, Bulgária
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://securitybsides.bg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c96a88a3b72@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:BSidesMilwaukee
+LOCATION:Milwaukee\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsidesmilwaukee-3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc5699d8791c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:BSides San Diego 2027
+LOCATION:San Diego\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidessd.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afd0304a9b80@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:BSidesSGF
+LOCATION:Springfield\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsidessgf-springfield-mo-usa/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6fd478cc7c52@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:CVE/FIRST VulnCon 2027 & Annual CNA Summit
+LOCATION:Scottsdale\, Estados Unidos
+DESCRIPTION:Resposta a incidentes\, inteligência de ameaças e defesa. S
+ ituação: confirmado.
+URL:https://www.first.org/conference/vulncon27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c11807cc7b01@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:DFC Europe
+LOCATION:Edimburgo\, Reino Unido
+DESCRIPTION:Digital Forensics Conference Europe Situação: divulgado.
+URL:https://dfrws.org/conferences/dfceurope2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c4fe07a074d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:HACK Conference 2027
+LOCATION:Seul\, Coreia do Sul
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://dothack.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0073e9f0f60@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:SCALE
+LOCATION:Pasaena\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:http://www.socallinuxexpo.org/scale/24x
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d56329ab5667@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270403
+SUMMARY:SunSecCon
+LOCATION:Pasadena\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://www.sunseccon.org/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d0075d0cd14@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:BSides Dehradun
+LOCATION:Dehradun\, Índia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-dehradun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:77578cdbaa10@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:BSidesSF 2027
+LOCATION:São Francisco\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidessf.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed95bee01288@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Hack in Cariri 2027
+LOCATION:A divulgar\, Juazeiro do Norte\, CE\, Brasil
+DESCRIPTION:Quarta edição\, com o tema “A era da IA”. O local ainda
+  será divulgado. Situação: confirmado.
+URL:https://hackincariri.com.br
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:88679862fbe5@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:OWASP BASC 2027
+LOCATION:Boston\, Estados Unidos
+DESCRIPTION:Segurança de aplicações e desenvolvimento seguro. Situaç
+ ão: confirmado.
+URL:https://basconf.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e44d56f8a04@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270408
+SUMMARY:CASCADE 2027
+LOCATION:Heilbronn\, Alemanha
+DESCRIPTION:Constructive Approaches for Security Analysis and Design of E
+ mbedded Systems Situação: divulgado.
+URL:https://cascade-conference.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b665896034f3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:The 6th Annual FHE.org Conference on Fully Homomorphic Encryption
+LOCATION:Seattle\, Estados Unidos
+DESCRIPTION:Pesquisa e aplicação de criptografia. Situação: divulgado
+ .
+URL:https://fhe.org/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ee99ba824eb@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:BSidesOK 2027
+LOCATION:Glenpool\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://sessionize.com/bsidesok-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b01d8b742a45@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:CT-RSA 2027
+LOCATION:São Francisco\, Estados Unidos
+DESCRIPTION:RSA Conference Cryptographers’ Track Situação: divulgado.
+URL:https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:174ee0db2f59@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:PQCSA summer school
+LOCATION:Eindhoven\, Países Baixos
+DESCRIPTION:Conferência acadêmica com artigos revisados por pares. Situ
+ ação: divulgado.
+URL:https://pqcsa.eu/events.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f6d66c6156a@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270408
+SUMMARY:Real World Crypto Symposium
+LOCATION:Seattle\, Estados Unidos
+DESCRIPTION:Pesquisa e aplicação de criptografia. Situação: divulgado
+ .
+URL:https://rwc.iacr.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59f48775ec6c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270409
+SUMMARY:RSAC 2027 Conference
+LOCATION:São Francisco\, Estados Unidos
+DESCRIPTION:Conferência global para profissionais\, lideranças\, pesqui
+ sa e mercado de segurança. Situação: confirmado.
+URL:https://www.rsaconference.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:814b7b85c576@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:SAC 2027
+LOCATION:Gwangju\, Coreia do Sul
+DESCRIPTION:ACM/SIGAPP Symposium On Applied Computing Situação: divulga
+ do.
+URL:https://www.sigapp.org/sac/sac2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a837af4f902d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270409
+SUMMARY:BSidesPrague
+LOCATION:Praga\, Tchéquia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:http://www.bsidesprg.cz/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a89bb9c7955@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270410
+SUMMARY:Theory and Practice of Multi-Party Computation Workshop
+LOCATION:Amsterdã\, Países Baixos
+DESCRIPTION:Conferência acadêmica com artigos revisados por pares. Situ
+ ação: divulgado.
+URL:https://www.multipartycomputation.com/tpmpc-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4b5c4ffd207a@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270410
+SUMMARY:AtlSecCon 2027
+LOCATION:Halifax\, Canadá
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://www.atlseccon.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:91290a959622@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:IT Summit Agro 2027
+LOCATION:Ribeirão Preto\, SP\, Brasil
+DESCRIPTION:Tecnologia\, inovação e cibersegurança no agronegócio\, p
+ ara lideranças. Situação: confirmado.
+URL:https://itsummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72b9829bd5f4@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:BSides Groningen
+LOCATION:Groningen\, Países Baixos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesgrunn.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b792e686ad3e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:BSides OT UK
+LOCATION:Manchester\, Reino Unido
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-ot-uk-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a4fd1128266@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:0xE Hacker Conference 2027
+LOCATION:Maceió Atlantic Suites\, Maceió\, AL\, Brasil
+DESCRIPTION:O encontro hacker de Alagoas\, na orla de Jatiúca. Situaçã
+ o: confirmado.
+URL:https://conference.oxehc.com.br
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d09abbba7759@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:International Workshop on Code-Based Cryptography
+LOCATION:Eindhoven\, Países Baixos
+DESCRIPTION:Pesquisa e aplicação de criptografia. Situação: divulgado
+ .
+URL:https://www.cb-crypto.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:672e4efefb9d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270416
+SUMMARY:Eurocrypt 2027
+LOCATION:Eindhoven\, Países Baixos
+DESCRIPTION:European Cryptology Conference Situação: divulgado.
+URL:https://eurocrypt.iacr.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:423b272bf912@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:TrustSecAI 2027
+LOCATION:Delft\, Países Baixos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://cs-conferences.acadiau.ca/ant-27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da49cf1df6d0@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:Span Cyber Security Arena 2027
+LOCATION:Poreč\, Croácia
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://spanarena.eu
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ca8bec3c159@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270418
+SUMMARY:BSides Idaho Falls
+LOCATION:Idaho Falls\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidesidahofalls.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5186798e65e2@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:CyTechCon 2027
+LOCATION:Baku\, Azerbaijão
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://cytechcon.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1da677d1ca19@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:GYN Hacker Conference (GHC) 2027
+LOCATION:A anunciar\, Goiânia\, GO\, Brasil
+DESCRIPTION:2ª edição da conferência hacker da comunidade GYNSec\, co
+ m palestras\, CTF e workshops. Situação: confirmado.
+URL:https://gynhc.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a6220d1a8a12@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:2027 Cyber Threat Intelligence Conference
+LOCATION:Berlim\, Alemanha
+DESCRIPTION:Resposta a incidentes\, inteligência de ameaças e defesa. S
+ ituação: confirmado.
+URL:https://www.first.org/conference/firstcti27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ca67c69e51@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270425
+SUMMARY:BSidesCharm 2027
+LOCATION:Baltimore\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidescharm.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:90df2c5b3a55@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:BSidesNash
+LOCATION:Nashville\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesnash.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd3a761f6ddf@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:BSidesKC
+LOCATION:Kansas City\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:http://www.bsideskc.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ecb802648c9@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:2027 Peak Incident Response TC
+LOCATION:Genebra\, Suíça
+DESCRIPTION:Resposta a incidentes\, inteligência de ameaças e defesa. S
+ ituação: confirmado.
+URL:https://www.first.org/events/colloquia/geneva2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82774dc2e765@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:SO-CON 2027
+LOCATION:Arlington\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://sessionize.com/so-con-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6834c87641fb@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Cybersecurity Standardisation Conference
+LOCATION:Europa\, União Europeia
+DESCRIPTION:11ª conferência europeia de padronização em ciberseguran
+ ça\, com a ENISA. Situação: confirmado.
+URL:https://www.enisa.europa.eu/events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38a066812cbe@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Botconf 2027
+LOCATION:Vannes\, França
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://www.botconf.eu/call-for-proposals/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07d704a4cd81@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:MinuteCon
+LOCATION:Cambridge\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://minutecon.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa4608919f93@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:BSides London (Canada)
+LOCATION:London\, Canadá
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-london-canada-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:248f8464959e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270504
+SUMMARY:Hardware-Oriented Security and Trust
+LOCATION:District of Columbia\, Estados Unidos
+DESCRIPTION:Conferência acadêmica com artigos revisados por pares. Situ
+ ação: divulgado.
+URL:https://host.conferences.computer.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed5c44dd9586@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:HOST 2027
+LOCATION:Washington DC\, Estados Unidos
+DESCRIPTION:IEEE International Symposium on Hardware Oriented Security an
+ d Trust Situação: divulgado.
+URL:https://host.conferences.computer.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb0ab5e078fe@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270507
+SUMMARY:SaTML 2027
+LOCATION:Reykjavik\, Islândia
+DESCRIPTION:IEEE Conference on Secure and Trustworthy Machine Learning Si
+ tuação: divulgado.
+URL:https://satml.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3addbbe46ca@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:BSides Bergen
+LOCATION:Bergen\, Noruega
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-bergen-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8213d66f98c1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:BSides Porto
+LOCATION:Porto\, Portugal
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesporto.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac7763c12b21@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:BSides Kerala
+LOCATION:Kochi\, Índia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsideskerala.in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f023a37c5172@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:BSides South Florida
+LOCATION:Fort Lauderdale\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-south-florida/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9351e842384d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:BSidesSLC
+LOCATION:Salt Lake City\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidesslc.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:185ef17f772e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:CybersecGO 2027
+LOCATION:Centro de Convenções de Goiânia\, Goiânia\, GO\, Brasil
+DESCRIPTION:Congresso de cibersegurança do Centro-Oeste\, no Centro de C
+ onvenções de Goiânia. Situação: confirmado.
+URL:https://www.cybersecgo.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5fe38593c367@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:Post-Quantum Conference
+LOCATION:Seattle\, Estados Unidos
+DESCRIPTION:Pesquisa e aplicação de criptografia. Situação: divulgado
+ .
+URL:https://pqconf.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a3e13fba0fa@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:SecretCon 2027
+LOCATION:Saint Paul\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://secretcon.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8947644b6cfb@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270515
+SUMMARY:PQCrypto 2027
+LOCATION:Waterloo\, Canadá
+DESCRIPTION:International Conference on Post-Quantum Cryptography Situaç
+ ão: divulgado.
+URL:https://pqcrypto2027.ca/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1b4b31a8d64@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:BSidesBUD
+LOCATION:Budapeste\, Hungria
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesbud.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33677b84b447@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:BSidesKnoxville
+LOCATION:Knoxville\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.10-sec.org/bsides-knoxville
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a26d08154a1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:cackalackycon
+LOCATION:Durham\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://cackalackycon.org/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:982cfe89f247@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270516
+SUMMARY:Ekoparty Miami 2027
+LOCATION:Fort Lauderdale\, Estados Unidos
+DESCRIPTION:A conferência hacker argentina nos Estados Unidos\, agora ju
+ nto com a HackMiami. Situação: confirmado.
+URL:https://ekoparty.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fabdae7e4eee@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:BSides Dayton
+LOCATION:Dayton\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesdayton.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acc9609548c1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:S&P (Oakland)
+LOCATION:Montreal\, Canadá
+DESCRIPTION:IEEE Symposium on Security and Privacy Situação: divulgado.
+URL:https://sp2027.ieee-security.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff4e5a3974a@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270522
+SUMMARY:SAFE-ML 2027
+LOCATION:San Sebastian\, Espanha
+DESCRIPTION:International Workshop on Secure\, Accountable\, and Verifiab
+ le Machine Learning Situação: divulgado.
+URL:https://conf.researchr.org/home/icst-2027/safe-ml-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe54ee9e8d72@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270523
+SUMMARY:BSides Białystok
+LOCATION:Białystok\, Polônia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-bialystok/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:68ecab7f7c70@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Milan0day 2027
+LOCATION:Milão\, Itália
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://k1nd4sus.it/events/milan0day2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:50dd31927e4b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:USEC 2027
+LOCATION:Montreal\, Canadá
+DESCRIPTION:Workshop on Usable Security and Privacy Situação: divulgado
+ .
+URL:https://usablesec.github.io/usec27/cfp.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d660d1827827@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:BSidesHBG
+LOCATION:Harrisburg\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:http://www.bsideshbg.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3dad26c4e612@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270523
+SUMMARY:OffensiveCon 2027
+LOCATION:Berlim\, Alemanha
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://pretalx.com/offensivecon27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:681306281edf@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:BSides Dublin
+LOCATION:Dublin\, Irlanda
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesdub.ie/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18dbc03e02f9@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270529
+SUMMARY:FSE 2027
+LOCATION:Maastricht\, Países Baixos
+DESCRIPTION:IACR Transactions on Symmetric Cryptology Situação: divulga
+ do.
+URL:https://fse.iacr.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa238c90e43c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:SECURE-AGRO
+LOCATION:Toronto\, Canadá
+DESCRIPTION:2nd International Workshop on Cybersecure\, Reliable\, and Eq
+ uitable Smart Agriculture Situação: divulgado.
+URL:https://cybersciencelab.com/events/workshop-secure-agro/secure-agro-2
+ 027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:edd4b44291b3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270529
+SUMMARY:Security Fest
+LOCATION:Göteborg\, Suécia
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://securityfest.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa326a17b17f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:TyphoonCon 2027
+LOCATION:Seul\, Coreia do Sul
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://typhooncon.com/call-for-papers-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dee4a271f85d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270603
+SUMMARY:Black Hat MEA 2027
+LOCATION:Malham\, Arábia Saudita
+DESCRIPTION:Edição adiada de dezembro de 2026\, com treinamentos\, brie
+ fings e arsenal. Situação: confirmado.
+URL:https://blackhatmea.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81410e8e3ed3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:CyberSecFest Belo Horizonte 2027
+LOCATION:Mercado de Origem\, Belo Horizonte\, MG\, Brasil
+DESCRIPTION:Conferência de segurança da informação. Situação: confi
+ rmado.
+URL:https://www.devopsbootcamp.net/cybersecfest-belohorizonte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:83cad437867b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:IT Summit Finance 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Tecnologia\, inovação e cibersegurança no mercado financei
+ ro\, no WTC São Paulo. Situação: confirmado.
+URL:https://itsummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c765c4ae871@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:SSTIC
+LOCATION:Rennes\, França
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://www.sstic.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:775162b7838f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:BSidesKristiansand
+LOCATION:Kristiansand\, Noruega
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsideskristiansand-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e886df4a3588@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:BSides Maine
+LOCATION:Portland\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidesmaine.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:399bc732dbf1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:BSides Vitória
+LOCATION:Vitória\, ES\, Brasil
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: data a confirmar.
+URL:https://bsides.vix.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59d9c1afd977@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270609
+SUMMARY:SAIS 2027
+LOCATION:Santa Clara\, Estados Unidos
+DESCRIPTION:USENIX Conference on Secure Agentic-AI Systems Situação: di
+ vulgado.
+URL:https://www.usenix.org/conference/sais27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45286e6b44a4@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Infosecurity Europe 2027
+LOCATION:Londres\, Reino Unido
+DESCRIPTION:Uma das maiores feiras de segurança da informação da Europ
+ a. Situação: confirmado.
+URL:https://www.infosecurityeurope.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9dff171eb29b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:7th NIST PQC Standardization Conference
+LOCATION:Gaithersburg\, Estados Unidos
+DESCRIPTION:Conferência acadêmica com artigos revisados por pares. Situ
+ ação: divulgado.
+URL:https://csrc.nist.gov/projects/post-quantum-cryptography
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad11515fdf22@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270612
+SUMMARY:Cybersecurity\, AI & Future Digital Infrastructure
+LOCATION:Singapura\, Singapura
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://cyberfuture2027.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:597b1995ea71@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270612
+SUMMARY:PrivaCI 2027
+LOCATION:Quebec City\, Canadá
+DESCRIPTION:The Annual Symposium on Applications of Contextual Integrity 
+ Situação: divulgado.
+URL:https://privaci.info/symposium/2027/cfp.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1166971edb08@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270613
+SUMMARY:BSidesSATX
+LOCATION:San Antonio\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidessatx.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96835736cff4@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:BSides SWFL (Southwest Florida)
+LOCATION:Fort Myers\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-swfl-southwest-florida/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81c985ac5c73@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:BSidesLeeds
+LOCATION:Leeds\, Reino Unido
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:http://www.bsidesleeds.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd4fcec853f1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270619
+SUMMARY:39th Annual FIRST Conference
+LOCATION:Bangcoc\, Tailândia
+DESCRIPTION:Resposta a incidentes\, inteligência de ameaças e defesa. S
+ ituação: confirmado.
+URL:https://www.first.org/conference/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca47887fbd74@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Trainings @ FIRSTCON27
+LOCATION:Bangcoc\, Tailândia
+DESCRIPTION:Resposta a incidentes\, inteligência de ameaças e defesa. S
+ ituação: confirmado.
+URL:https://www.first.org/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:641c87b1c6ae@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:ACM SaT-CPS
+LOCATION:Fort Collins\, Estados Unidos
+DESCRIPTION:ACM Workshop on Secure and Trustworthy Cyber Physical Systems
+  Situação: divulgado.
+URL:https://sites.google.com/view/sat-cps2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7400584de07d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:CODASPY 2027
+LOCATION:Fort Collins\, Estados Unidos
+DESCRIPTION:ACM Conference on Data and Application Security and Privacy S
+ ituação: divulgado.
+URL:http://www.codaspy.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a093fd4c7f79@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:Gartner Security & Risk Management Summit EUA
+LOCATION:National Harbor\, Estados Unidos
+DESCRIPTION:Evento da Gartner para CISOs e líderes de risco. Situação:
+  data a confirmar.
+URL:https://www.gartner.com/en/conferences/na/security-risk-management-us
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74c2716673e7@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:IFIP SEC 2027
+LOCATION:Linköping\, Suécia
+DESCRIPTION:IFIP International Information Security and Privacy Conferenc
+ e Situação: divulgado.
+URL:https://ifipsec.org/cfp.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a22327fa3c7@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270619
+SUMMARY:IT Security Summit Berlin
+LOCATION:Berlim\, Alemanha
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://it-security-summit.com/berlin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f981902247ee@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:Web Summit Rio 2027
+LOCATION:Riocentro\, Rio de Janeiro\, RJ\, Brasil
+DESCRIPTION:Evento geral de tecnologia\, com conteúdo de segurança e pr
+ ivacidade. Situação: confirmado.
+URL:https://rio.websummit.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:768a7d80c362@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270617
+SUMMARY:IFIP WNDSS
+LOCATION:Linköping\, Suécia
+DESCRIPTION:IFIP International Workshop on Network and Distributed System
+ s Security Situação: divulgado.
+URL:https://ifiptc11.org/wg114-events/wg114-workshop
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:915fa8d37c2c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:BSides Birmingham
+LOCATION:Birmingham\, Reino Unido
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidesbrum.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9f8920170fc3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:ISA OT Cybersecurity Summit
+LOCATION:Atenas\, Grécia
+DESCRIPTION:Segurança de ambientes industriais e infraestrutura crítica
+ . Situação: divulgado.
+URL:https://otcs.isa.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3357061ed0f8@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270702
+SUMMARY:WEIS 2027
+LOCATION:Munique\, Alemanha
+DESCRIPTION:Workshop on the Economics of Information Security Situação:
+  divulgado.
+URL:https://weis2027.econinfosec.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45fdc98c3777@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270620
+SUMMARY:BSidesExeter
+LOCATION:Exeter\, Reino Unido
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesexeter.co.uk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deeba1ada984@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:OWASP Global AppSec EU 2027
+LOCATION:Viena\, Áustria
+DESCRIPTION:Segurança de aplicações e desenvolvimento seguro. Situaç
+ ão: confirmado.
+URL:https://owasp.org/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7bcc865a32d9@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270624
+SUMMARY:BSides Ume
+LOCATION:Umeå\, Suécia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://indico.neic.no/event/302/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe5f04f4bbcd@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270626
+SUMMARY:DSN 2027
+LOCATION:Berlim\, Alemanha
+DESCRIPTION:The International Conference on Dependable Systems and Networ
+ ks Situação: divulgado.
+URL:https://dsn2027-berlin.github.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e6d8e8356db@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Troopers 2027
+LOCATION:Heidelberg\, Alemanha
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://cfp.troopers.de/tr27-cfp/cfp
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10a0f1849c1e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:BSides Athens
+LOCATION:Atenas\, Grécia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesath.gr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efe85b93edd2@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:ACNS 2027
+LOCATION:Egham\, Reino Unido
+DESCRIPTION:International Conference on Applied Cryptography and Network 
+ Security Situação: divulgado.
+URL:https://acns2027.isg.rhul.ac.uk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9425843fb1b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:CIMSS 2027
+LOCATION:Royal Holloway\, Reino Unido
+DESCRIPTION:International Workshop on Critical Infrastructure and Maritim
+ e Systems Security Situação: divulgado.
+URL:https://cimss2027.github.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ad756782150@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Identiverse 2027
+LOCATION:Las Vegas\, Estados Unidos
+DESCRIPTION:Identidade\, autenticação e controle de acesso. Situação:
+  divulgado.
+URL:https://identiverse.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8541541e71ee@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:CyberSecFest São Paulo 2027
+LOCATION:Bisutti Contemporâneo (Av. Morumbi\, 8076)\, São Paulo\, SP\, 
+ Brasil
+DESCRIPTION:Conferência de segurança da informação. Situação: confi
+ rmado.
+URL:https://www.devopsbootcamp.net/cybersecfest-saopaulo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c2d39cba54d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270703
+SUMMARY:WiSec 2027
+LOCATION:Singapura\, Singapura
+DESCRIPTION:ACM Conference on Security and Privacy in Wireless and Mobile
+  Networks Situação: divulgado.
+URL:https://ntu-dtc.github.io/wisec2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:67e226a78aa2@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270703
+SUMMARY:DIMVA 2027
+LOCATION:Enschede\, Países Baixos
+DESCRIPTION:The Conference on Detection of Intrusions and Malware & Vulne
+ rability Assessment Situação: divulgado.
+URL:https://www.dimva.org/dimva2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3cbdd3b35d7e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270705
+SUMMARY:OmniCTF 2027 Quals
+LOCATION:Online\, Online
+DESCRIPTION:Competição de captura de bandeira. Aberto a todos. Situaç
+ ão: divulgado.
+URL:https://omnictf.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e805b9d4f19@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270710
+SUMMARY:Euro S&P 2027
+LOCATION:Madri\, Espanha
+DESCRIPTION:IEEE European Symposium on Security and Privacy Situação: d
+ ivulgado.
+URL:https://eurosp2027.ieee-security.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b6978cf719f9@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270711
+SUMMARY:ACISP 2027
+LOCATION:Melbourne\, Austrália
+DESCRIPTION:Australasian Conference on Information Security and Privacy S
+ ituação: divulgado.
+URL:https://acisp.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9fc0f353fc7@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:AfricaCrypt
+LOCATION:Abidjan\, Costa do Marfim
+DESCRIPTION:International Conference on Cryptography Africa Situação: d
+ ivulgado.
+URL:https://africacrypt2027.ci/call-for-papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b9b6eca41de@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270709
+SUMMARY:BSides Taiwan
+LOCATION:Taiwan\, Taiwan
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-taiwan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb30683052b7@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270728
+SUMMARY:AD&D 2027
+LOCATION:Madri\, Espanha
+DESCRIPTION:Workshop on Active Defense and Deception Situação: divulgad
+ o.
+URL:https://adnd.work/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:376c6d5179fa@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270717
+SUMMARY:ASIA CCS 2027
+LOCATION:Macau\, Macau
+DESCRIPTION:ACM Asia Conference on Computer and Communications Security S
+ ituação: divulgado.
+URL:https://asiaccs2027.cityu.edu.mo/home/index.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb239a70a03b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270714
+SUMMARY:SecDev 2027
+LOCATION:Shenzhen\, China
+DESCRIPTION:ACM Secure Development Conference (SecDev) Situação: divulg
+ ado.
+URL:https://conf.researchr.org/home/secdev-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb54b331a6e3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:EnergySP 2027
+LOCATION:Macau\, China
+DESCRIPTION:ACM SIGEnergy-SIGSAC Workshop on Cybersecurity and Privacy of
+  Energy Systems Situação: divulgado.
+URL:https://energysp.github.io/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0ae5fedc75f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Security BSides CDMX 2027
+LOCATION:Cidade do México\, México
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidescdmx.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f06c2d4fcf2f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270725
+SUMMARY:PETS 2027
+LOCATION:Delft\, Países Baixos
+DESCRIPTION:Privacy Enhancing Technologies Symposium Situação: divulgad
+ o.
+URL:https://www.petsymposium.org/cfp27.php
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:468bbb4942ad@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270722
+SUMMARY:SACMAT 2027
+LOCATION:Durham\, Reino Unido
+DESCRIPTION:ACM Symposium on Access Control Models and Technologies Situa
+ ção: divulgado.
+URL:https://www.sacmat.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5079d759b6b5@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270723
+SUMMARY:SECRYPT 2027
+LOCATION:Roma\, Itália
+DESCRIPTION:International Conference on Security and Cryptography Situaç
+ ão: divulgado.
+URL:https://secrypt.scitevents.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30533d374264@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270806
+SUMMARY:Black Hat USA 2027
+LOCATION:Las Vegas\, Estados Unidos
+DESCRIPTION:Treinamentos\, briefings técnicos e demonstrações de ferra
+ mentas. Situação: confirmado.
+URL:https://www.blackhat.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f824ba8fd12@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270805
+SUMMARY:Conferência Gartner Cibersegurança & Gestão de Risco 2027
+LOCATION:Hotel WTC Sheraton\, São Paulo\, SP\, Brasil
+DESCRIPTION:Conferência de segurança da informação. Situação: confi
+ rmado.
+URL:https://www.gartner.com/pt-br/conferences/la/security-risk-management
+ -brazil
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6bc391d6f68c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270809
+SUMMARY:DEF CON 35
+LOCATION:Las Vegas\, Estados Unidos
+DESCRIPTION:Grande encontro da comunidade hacker\, com villages\, pesquis
+ as e CTFs. Situação: data a confirmar.
+URL:https://defcon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6301ca2d44f8@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270811
+SUMMARY:SOUPS 2027
+LOCATION:Denver\, Estados Unidos
+DESCRIPTION:Symposium on Usable Privacy and Security Situação: divulgad
+ o.
+URL:https://www.usenix.org/conference/soups2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62a40118762f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270814
+SUMMARY:TechMentor & Cybersecurity Live 2027
+LOCATION:Redmond\, Estados Unidos
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://techmentorevents.com/events/microsofthq-2027/home.aspx
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5596890c0948@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270811
+SUMMARY:VehicleSec
+LOCATION:Denver\, Estados Unidos
+DESCRIPTION:USENIX Symposium on Vehicle Security and Privacy Situação: 
+ divulgado.
+URL:https://www.usenix.org/conference/vehiclesec27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbd7918d1441@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270814
+SUMMARY:USENIX Security
+LOCATION:Denver\, Estados Unidos
+DESCRIPTION:USENIX Security Symposium Situação: divulgado.
+URL:https://www.usenix.org/conference/usenixsecurity27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2fc7a30e4761@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270820
+SUMMARY:Crypto 2027
+LOCATION:Santa Barbara\, Estados Unidos
+DESCRIPTION:International Cryptology Conference Situação: divulgado.
+URL:https://crypto.iacr.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c8b0b8a02dc0@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270820
+SUMMARY:The 22nd Asia Joint Conference on Information Security
+LOCATION:Urayasu\, Japão
+DESCRIPTION:Conferência acadêmica com artigos revisados por pares. Situ
+ ação: divulgado.
+URL:https://asiajcis.github.io/www/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6a1bbef60579@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Conf42 Software Supply Chain Security 2027
+LOCATION:Online\, Online
+DESCRIPTION:Segurança de aplicações e desenvolvimento seguro. Situaç
+ ão: divulgado.
+URL:https://www.conf42.com/supplychain2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0973191e0df1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:BSides Fortaleza
+LOCATION:Fortaleza\, CE\, Brasil
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-fortaleza-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5dd22075ce7b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:OmniCTF 2027 Finals
+LOCATION:Constanța\, Romênia
+DESCRIPTION:Competição de captura de bandeira. Só para classificados. 
+ Situação: divulgado.
+URL:https://omnictf.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1525e523ceb@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270828
+SUMMARY:SAC 2027
+LOCATION:Victoria\, Canadá
+DESCRIPTION:Selected Areas in Cryptography Situação: divulgado.
+URL:https://sacworkshop.org/SAC27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf58ba894377@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270828
+SUMMARY:ARES 2027
+LOCATION:Veneza\, Itália
+DESCRIPTION:International Conference on Availability\, Reliability and Se
+ curity Situação: divulgado.
+URL:https://www.ares-conference.eu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64f19b84810e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Febraban Tech 2027
+LOCATION:Distrito Anhembi\, São Paulo\, SP\, Brasil
+DESCRIPTION:Congresso de tecnologia e inovação do setor financeiro\, co
+ m conteúdo de cibersegurança e fraudes. Situação: confirmado.
+URL:https://febrabantech.febraban.org.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:388672ab627f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270828
+SUMMARY:PST 2027
+LOCATION:Sheffield\, Reino Unido
+DESCRIPTION:Annual International Conference on Privacy\, Security\, and T
+ rust Situação: divulgado.
+URL:https://pstnet.ca/pst2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb40a262cb6f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270910
+SUMMARY:CHES 2027
+LOCATION:Cancún\, México
+DESCRIPTION:IACR Transactions on Cryptographic Hardware and Embedded Syst
+ ems Situação: divulgado.
+URL:https://ches.iacr.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1cd135577f4@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270910
+SUMMARY:Billington CyberSecurity Summit 2027
+LOCATION:Washington\, Estados Unidos
+DESCRIPTION:18ª edição\, focada em segurança nacional\, governo e lid
+ erança. Situação: confirmado.
+URL:https://billingtoncybersummit.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a6ff362f0e5f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270909
+SUMMARY:CYB3R DAYS Czechia 2027
+LOCATION:Praga\, Tchéquia
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://www.cyb3r-days.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fbf99ba8f415@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270915
+SUMMARY:BSides Edmonton
+LOCATION:Edmonton\, Canadá
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesedmonton.ca/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01311936ebc9@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270918
+SUMMARY:CSF 2027
+LOCATION:Tóquio\, Japão
+DESCRIPTION:IEEE Computer Security Foundations Symposium Situação: divu
+ lgado.
+URL:https://www.ieee-security.org/TC/CSF2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fee7d386c639@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270918
+SUMMARY:ESORICS 2027
+LOCATION:Viena\, Áustria
+DESCRIPTION:European Symposium on Research in Computer Security Situaçã
+ o: divulgado.
+URL:https://www.esorics2027.org/call-for/papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f0173dc83ca@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Mind The Sec 2027
+LOCATION:Transamérica Expo Center\, São Paulo\, SP\, Brasil
+DESCRIPTION:Maior evento corporativo de segurança da informação da Am
+ érica Latina\; data publicada por empresa participante\; pré-reserva e
+  chamada de palestras 2027 no site do evento. Situação: confirmado.
+URL:https://www.mindthesec.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3800261162ed@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270918
+SUMMARY:MCTTP Munich Cyber Tactics\, Techniques & Procedures 2027
+LOCATION:Munique\, Alemanha
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://www.mcttp.de
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:229017c7fe32@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:BSides Kraków 2027
+LOCATION:Cracóvia\, Polônia
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsideskrakow.pl
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d63b1b59dbe@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:OWASP Global AppSec USA 2027
+LOCATION:Atlanta\, Estados Unidos
+DESCRIPTION:Segurança de aplicações e desenvolvimento seguro. Situaç
+ ão: confirmado.
+URL:https://owasp.org/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b6ee21a4650@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Gartner IT Symposium/Xpo 2027 (antiga Conferência CIO & IT Execu
+ tive)
+LOCATION:Sheraton São Paulo WTC Hotel\, São Paulo\, SP\, Brasil
+DESCRIPTION:Evento de TI corporativa com trilha de segurança\, voltado a
+  CIOs e executivos de TI. Situação: confirmado.
+URL:https://www.gartner.com/en/conferences/la/symposium-brazil
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7a16ec09130@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:BSides Sacramento
+LOCATION:Sacramento\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidessac.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45086a2a8124@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271001
+SUMMARY:Cyber Security For Critical Assets #CS4CA
+LOCATION:Londres\, Reino Unido
+DESCRIPTION:Segurança de ambientes industriais e infraestrutura crítica
+ . Situação: divulgado.
+URL:https://europe.cs4ca.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ab02badbb63@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Futurecom 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Infraestrutura digital\, telecom\, cloud e segurança\, no S
+ ão Paulo Expo. Situação: confirmado.
+URL:https://www.futurecom.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dfdb45429685@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271014
+SUMMARY:ISC2 Security Congress 2027
+LOCATION:National Harbor\, Estados Unidos
+DESCRIPTION:Conteúdo técnico e estratégico para profissionais certific
+ ados e líderes. Situação: confirmado.
+URL:https://www.isc2.org/congress
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eba628d605eb@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271016
+SUMMARY:CCS 2027
+LOCATION:Atlanta\, Estados Unidos
+DESCRIPTION:ACM Conference on Computer and Communications Security Situa
+ ção: divulgado.
+URL:https://www.sigsac.org/ccs/CCS2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4dc79f3c04d9@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271019
+SUMMARY:SecureComm
+LOCATION:Hefei\, China
+DESCRIPTION:EAI International Conference on Security and Privacy in Commu
+ nication Networks​ Situação: divulgado.
+URL:https://securecomm.eai-conferences.org/2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dc576d5a83f4@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:BSides Phoenix
+LOCATION:Phoenix\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsidesphoenix.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab6c69a29d6b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271020
+SUMMARY:Cyber Security Summit Brasil 2027
+LOCATION:A ser anunciado\, São Paulo\, SP\, Brasil
+DESCRIPTION:11ª edição\, com lideranças de segurança\, risco\, tecno
+ logia e governo. Situação: confirmado.
+URL:https://cybersecuritysummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:929e54b62aad@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271022
+SUMMARY:MarCaS 2027
+LOCATION:Daytona Beach\, Estados Unidos
+DESCRIPTION:IEEE LCN Special Track on Maritime Communication and Security
+  Situação: divulgado.
+URL:https://www.lcn-marcas.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e0b8e021e5c@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:International Conference on Next-Generation Cyber-Physical System
+ s and Industrial IoT 2027
+LOCATION:Estocolmo\, Suécia
+DESCRIPTION:Segurança de ambientes industriais e infraestrutura crítica
+ . Situação: divulgado.
+URL:https://cpsiiot2027.org
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:99f00e4a4402@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:CS4CA LatAm 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Cibersegurança de infraestrutura crítica e ambientes indust
+ riais (IT e OT). Situação: confirmado.
+URL:https://latam.cs4ca.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:219edfeb32da@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271031
+SUMMARY:ICICS 2027
+LOCATION:Chengdu\, China
+DESCRIPTION:International Conference on Information and Communications Se
+ curity Situação: divulgado.
+URL:https://icics2027.github.io/ICICS-bot/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16eba770fde7@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:OffensiveCon Tokyo 2027
+LOCATION:Tóquio\, Japão
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://pretalx.com/offensivecon27-tokyo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:613a66bdd7db@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Nullbyte Security Conference 2027
+LOCATION:Museu Geológico da Bahia (Vitória)\, Salvador\, BA\, Brasil
+DESCRIPTION:Conferência hacker de Salvador\, focada em pesquisa ofensiva
+ . Situação: confirmado.
+URL:https://nullbyte-con.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0523242525b1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:IT Summit Nacional 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Encontro para líderes de tecnologia e segurança\, no WTC S
+ ão Paulo. Situação: confirmado.
+URL:https://itsummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd07839e240d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271120
+SUMMARY:BSides Ottawa
+LOCATION:Ottawa\, Canadá
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidesottawa.ca/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbbf90557f54@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271211
+SUMMARY:IT Security Summit Munich
+LOCATION:Munique\, Alemanha
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://it-security-summit.com/munich
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6d11b981fe2f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271218
+SUMMARY:Asiacrypt 2027
+LOCATION:Nagoya\, Japão
+DESCRIPTION:Pesquisa e aplicação de criptografia. Situação: divulgado
+ .
+URL:https://asiacrypt.iacr.org/2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:714753c47d9a@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20280611
+DTEND;VALUE=DATE:20280617
+SUMMARY:40th Annual FIRST Conference
+LOCATION:Praga\, Tchéquia
+DESCRIPTION:Resposta a incidentes\, inteligência de ameaças e defesa. S
+ ituação: confirmado.
+URL:https://www.first.org/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a89e78ddbd95@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20280619
+DTEND;VALUE=DATE:20280624
+SUMMARY:OWASP Global AppSec EU 2028
+LOCATION:Viena\, Áustria
+DESCRIPTION:Segurança de aplicações e desenvolvimento seguro. Situaç
+ ão: confirmado.
+URL:https://owasp.org/events/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

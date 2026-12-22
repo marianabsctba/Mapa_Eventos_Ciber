@@ -1,0 +1,23 @@
+name: Indicar ou corrigir evento
+description: Sugira um evento de cibersegurança ou avise sobre um erro
+title: "[Evento] "
+body:
+  - type: input
+    id: nome
+    attributes: { label: Nome do evento }
+    validations: { required: true }
+  - type: input
+    id: data
+    attributes: { label: Data, placeholder: "12 a 14/08/2027" }
+    validations: { required: true }
+  - type: input
+    id: local
+    attributes: { label: Cidade e estado (ou país), placeholder: "Recife, PE" }
+    validations: { required: true }
+  - type: input
+    id: site
+    attributes: { label: Site oficial, placeholder: "https://" }
+    validations: { required: true }
+  - type: textarea
+    id: obs
+    attributes: { label: Observações }

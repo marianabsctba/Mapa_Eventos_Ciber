@@ -1,0 +1,388 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Be Safe Academy//Cyber Agenda//PT-BR
+X-WR-CALNAME:Cyber Agenda | Be Safe Academy
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:8ec21c9e0dd0@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Intro ao Car Hacking - Como é possivel fazer do carro o seu Joys
+ tick
+LOCATION:Campinas\, SP\, Brasil
+DESCRIPTION:Encontro do Laboratório Hacker de Campinas. Situação: conf
+ irmado.
+URL:https://eventos.lhc.net.br/event/intro-ao-car-hacking-como-e-possivel
+ -fazer-do-carro-o-seu-joystick
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d46ebbb9b112@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:DPOday 2027
+LOCATION:Cubo Itaú (Vila Olímpia)\, São Paulo\, SP\, Brasil
+DESCRIPTION:Encontro anual de DPOs e profissionais de privacidade organiz
+ ado pela DPOnet no Dia Internacional da Proteção de Dados\; lote 2 enc
+ errado em 15/12/2026\, consulte o valor atual no site. Situação: confi
+ rmado.
+URL:https://dpoday.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:671786a8579f@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Oxum Hacker Conference 2027
+LOCATION:Espaço Cultural Raul Chaves\, Faculdade de Direito da UFBA (Gra
+ ça)\, Salvador\, BA\, Brasil
+DESCRIPTION:Conferência hacker comunitária e sem fins lucrativos organi
+ zada pela Axé Sec. Situação: confirmado.
+URL:https://www.sympla.com.br/evento/oxum-hacker-conference-2027/3585321
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1be300e267fb@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Talk - { Hardware Hacking }
+LOCATION:Campinas\, SP\, Brasil
+DESCRIPTION:Encontro do Laboratório Hacker de Campinas. Situação: conf
+ irmado.
+URL:https://eventos.lhc.net.br/event/talk-hardware-hacking
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e5ddd122e26@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270218
+SUMMARY:WITSA Global AI Summit Rio 2027
+LOCATION:A divulgar\, Rio de Janeiro\, RJ\, Brasil
+DESCRIPTION:Evento geral de TI e inteligência artificial (Assespro-RJ/WI
+ TSA)\, com conteúdo de segurança de TI e resiliência cibernética\; c
+ ongresso principal em 16 e 17/02. Situação: confirmado.
+URL:https://assespro.rio/aisummit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4915cd49938@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:Dia da Internet Segura 2027
+LOCATION:Múltiplas cidades\, Brasil
+DESCRIPTION:Iniciativa de conscientização\, educação e boas práticas
+  de segurança digital. Situação: confirmado.
+URL:https://www.diadainternetsegura.org.br
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19b0014bb9f5@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:SecOps Summit 2027
+LOCATION:Centro de Eventos FIERGS\, Porto Alegre\, RS\, Brasil
+DESCRIPTION:Feira de segurança digital e operações de TI\, no Centro d
+ e Eventos da FIERGS. Situação: confirmado.
+URL:https://secopssummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:944757047641@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Security Leaders Brasília 2027
+LOCATION:Windsor Plaza Brasília Hotel\, Brasília\, DF\, Brasil
+DESCRIPTION:Edição regional do congresso Security Leaders para líderes
+  de segurança da informação. Situação: confirmado.
+URL:https://securityleaders.com.br/eventos/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76b1ccf27490@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:Febraban SEC 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Fraudes e golpes\, segurança cibernética e bancária no set
+ or financeiro. Quarta edição. Situação: confirmado.
+URL:https://febrabantech.febraban.org.br/febrabansec
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:018f3df5206b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:BSides Rio de Janeiro 2027
+LOCATION:A divulgar\, Rio de Janeiro\, RJ\, Brasil
+DESCRIPTION:Conferência comunitária com hacking\, trilhas técnicas e n
+ etworking. Situação: confirmado.
+URL:https://bsides.rio.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c5aeb66d45d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Tosconf[7]
+LOCATION:Campinas\, SP\, Brasil
+DESCRIPTION:Encontro do Laboratório Hacker de Campinas. Situação: conf
+ irmado.
+URL:https://eventos.lhc.net.br/event/tosconf7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed95bee01288@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Hack in Cariri 2027
+LOCATION:A divulgar\, Juazeiro do Norte\, CE\, Brasil
+DESCRIPTION:Quarta edição\, com o tema “A era da IA”. O local ainda
+  será divulgado. Situação: confirmado.
+URL:https://hackincariri.com.br
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:91290a959622@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:IT Summit Agro 2027
+LOCATION:Ribeirão Preto\, SP\, Brasil
+DESCRIPTION:Tecnologia\, inovação e cibersegurança no agronegócio\, p
+ ara lideranças. Situação: confirmado.
+URL:https://itsummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a4fd1128266@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:0xE Hacker Conference 2027
+LOCATION:Maceió Atlantic Suites\, Maceió\, AL\, Brasil
+DESCRIPTION:O encontro hacker de Alagoas\, na orla de Jatiúca. Situaçã
+ o: confirmado.
+URL:https://conference.oxehc.com.br
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1da677d1ca19@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:GYN Hacker Conference (GHC) 2027
+LOCATION:A anunciar\, Goiânia\, GO\, Brasil
+DESCRIPTION:2ª edição da conferência hacker da comunidade GYNSec\, co
+ m palestras\, CTF e workshops. Situação: confirmado.
+URL:https://gynhc.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:185ef17f772e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:CybersecGO 2027
+LOCATION:Centro de Convenções de Goiânia\, Goiânia\, GO\, Brasil
+DESCRIPTION:Congresso de cibersegurança do Centro-Oeste\, no Centro de C
+ onvenções de Goiânia. Situação: confirmado.
+URL:https://www.cybersecgo.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81410e8e3ed3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:CyberSecFest Belo Horizonte 2027
+LOCATION:Mercado de Origem\, Belo Horizonte\, MG\, Brasil
+DESCRIPTION:Conferência de segurança da informação. Situação: confi
+ rmado.
+URL:https://www.devopsbootcamp.net/cybersecfest-belohorizonte
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:83cad437867b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:IT Summit Finance 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Tecnologia\, inovação e cibersegurança no mercado financei
+ ro\, no WTC São Paulo. Situação: confirmado.
+URL:https://itsummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:399bc732dbf1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:BSides Vitória
+LOCATION:Vitória\, ES\, Brasil
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: data a confirmar.
+URL:https://bsides.vix.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f981902247ee@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:Web Summit Rio 2027
+LOCATION:Riocentro\, Rio de Janeiro\, RJ\, Brasil
+DESCRIPTION:Evento geral de tecnologia\, com conteúdo de segurança e pr
+ ivacidade. Situação: confirmado.
+URL:https://rio.websummit.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8541541e71ee@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:CyberSecFest São Paulo 2027
+LOCATION:Bisutti Contemporâneo (Av. Morumbi\, 8076)\, São Paulo\, SP\, 
+ Brasil
+DESCRIPTION:Conferência de segurança da informação. Situação: confi
+ rmado.
+URL:https://www.devopsbootcamp.net/cybersecfest-saopaulo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f824ba8fd12@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270805
+SUMMARY:Conferência Gartner Cibersegurança & Gestão de Risco 2027
+LOCATION:Hotel WTC Sheraton\, São Paulo\, SP\, Brasil
+DESCRIPTION:Conferência de segurança da informação. Situação: confi
+ rmado.
+URL:https://www.gartner.com/pt-br/conferences/la/security-risk-management
+ -brazil
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0973191e0df1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:BSides Fortaleza
+LOCATION:Fortaleza\, CE\, Brasil
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://bsides.org/event/bsides-fortaleza-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64f19b84810e@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Febraban Tech 2027
+LOCATION:Distrito Anhembi\, São Paulo\, SP\, Brasil
+DESCRIPTION:Congresso de tecnologia e inovação do setor financeiro\, co
+ m conteúdo de cibersegurança e fraudes. Situação: confirmado.
+URL:https://febrabantech.febraban.org.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f0173dc83ca@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Mind The Sec 2027
+LOCATION:Transamérica Expo Center\, São Paulo\, SP\, Brasil
+DESCRIPTION:Maior evento corporativo de segurança da informação da Am
+ érica Latina\; data publicada por empresa participante\; pré-reserva e
+  chamada de palestras 2027 no site do evento. Situação: confirmado.
+URL:https://www.mindthesec.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b6ee21a4650@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Gartner IT Symposium/Xpo 2027 (antiga Conferência CIO & IT Execu
+ tive)
+LOCATION:Sheraton São Paulo WTC Hotel\, São Paulo\, SP\, Brasil
+DESCRIPTION:Evento de TI corporativa com trilha de segurança\, voltado a
+  CIOs e executivos de TI. Situação: confirmado.
+URL:https://www.gartner.com/en/conferences/la/symposium-brazil
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ab02badbb63@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271008
+SUMMARY:Futurecom 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Infraestrutura digital\, telecom\, cloud e segurança\, no S
+ ão Paulo Expo. Situação: confirmado.
+URL:https://www.futurecom.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab6c69a29d6b@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271020
+SUMMARY:Cyber Security Summit Brasil 2027
+LOCATION:A ser anunciado\, São Paulo\, SP\, Brasil
+DESCRIPTION:11ª edição\, com lideranças de segurança\, risco\, tecno
+ logia e governo. Situação: confirmado.
+URL:https://cybersecuritysummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:99f00e4a4402@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:CS4CA LatAm 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Cibersegurança de infraestrutura crítica e ambientes indust
+ riais (IT e OT). Situação: confirmado.
+URL:https://latam.cs4ca.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:613a66bdd7db@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Nullbyte Security Conference 2027
+LOCATION:Museu Geológico da Bahia (Vitória)\, Salvador\, BA\, Brasil
+DESCRIPTION:Conferência hacker de Salvador\, focada em pesquisa ofensiva
+ . Situação: confirmado.
+URL:https://nullbyte-con.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0523242525b1@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:IT Summit Nacional 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Encontro para líderes de tecnologia e segurança\, no WTC S
+ ão Paulo. Situação: confirmado.
+URL:https://itsummit.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
