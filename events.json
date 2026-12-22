@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T12:15:39+00:00",
+ "updated_at": "2026-12-22T15:51:23+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -34,13 +34,13 @@
   {
    "name": "Security BSides",
    "url": "https://bsides.org/events/",
-   "events": 58,
+   "events": 59,
    "ok": true
   },
   {
    "name": "developers.events",
    "url": "https://developers.events/",
-   "events": 54,
+   "events": 59,
    "ok": true
   },
   {
@@ -2131,6 +2131,21 @@
    "id": "a4915cd49938"
   },
   {
+   "name": "C3S 2027 - Cyber Security & Sovereignty Summit",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "Cibersegurança",
+   "type": "conferencia",
+   "description": "Conferência de segurança da informação.",
+   "url": "https://tech-riders.de/cybersecurity-sovereignty-summit-c3s-online/",
+   "source": "developers.events",
+   "status": "DIVULGADO",
+   "id": "0a5e7fcedbb3"
+  },
+  {
    "name": "FOSDEM 2027: Beyond the CRA – Building Secure and Resilient Open Source",
    "start": "2027-02-17",
    "end": "2027-02-17",
@@ -2264,6 +2279,23 @@
    "source": "developers.events",
    "status": "DIVULGADO",
    "id": "e1b1bdb00bef"
+  },
+  {
+   "name": "Cyber Resilience & Recovery Summit 2027",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "Cibersegurança",
+   "type": "conferencia",
+   "description": "Conferência de segurança da informação.",
+   "url": "https://www.securitysummits.com/event/ransomware-resilience-recovery-summit/",
+   "cfp_url": "https://sessionize.com/cyber-resilience-recovery-summit",
+   "cfp_until": "2027-01-08",
+   "source": "developers.events",
+   "status": "DIVULGADO",
+   "id": "17bbc2c81d87"
   },
   {
    "name": "Nullcon Goa 2027",
@@ -3501,6 +3533,23 @@
    "id": "a6220d1a8a12"
   },
   {
+   "name": "QA&TEST Safety & Cybersecurity 2027",
+   "start": "2027-04-21",
+   "end": "2027-04-22",
+   "city": "Madri",
+   "country": "Espanha",
+   "format": "presencial",
+   "category": "Cibersegurança",
+   "type": "conferencia",
+   "description": "Conferência de segurança da informação.",
+   "url": "https://safety.qatest.org/?lang=en",
+   "cfp_url": "https://safety.qatest.org/call-for-papers-2027/?lang=en",
+   "cfp_until": "2027-01-15",
+   "source": "developers.events",
+   "status": "DIVULGADO",
+   "id": "03baa33c1566"
+  },
+  {
    "name": "BSidesCharm 2027",
    "start": "2027-04-23",
    "end": "2027-04-24",
@@ -4244,6 +4293,21 @@
    "id": "775162b7838f"
   },
   {
+   "name": "BSides Buffalo",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "city": "Buffalo",
+   "country": "Estados Unidos",
+   "format": "presencial",
+   "category": "Comunidade",
+   "type": "conferencia",
+   "description": "Conferência comunitária, com palestras técnicas e networking.",
+   "url": "https://www.bsidesbuffalo.org/",
+   "source": "Security BSides",
+   "status": "DIVULGADO",
+   "id": "fab8e86e3540"
+  },
+  {
    "name": "BSides Maine",
    "start": "2027-06-05",
    "end": "2027-06-05",
@@ -4959,6 +5023,23 @@
    "source": "Security Deadlines",
    "status": "DIVULGADO",
    "id": "468bbb4942ad"
+  },
+  {
+   "name": "QRS 2027 - Software Quality, Reliability, and Security",
+   "start": "2027-07-20",
+   "end": "2027-07-22",
+   "city": "Paris",
+   "country": "França",
+   "format": "presencial",
+   "category": "AppSec",
+   "type": "conferencia",
+   "description": "Segurança de aplicações e desenvolvimento seguro.",
+   "url": "https://qrs27.techconf.org/",
+   "cfp_url": "https://qrs27.techconf.org/submission",
+   "cfp_until": "2027-04-20",
+   "source": "developers.events",
+   "status": "DIVULGADO",
+   "id": "4bdf38ed13c7"
   },
   {
    "name": "SECRYPT 2027",
@@ -5681,6 +5762,21 @@
    "source": "Security BSides",
    "status": "DIVULGADO",
    "id": "cd07839e240d"
+  },
+  {
+   "name": "Oh My Hack 2027",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "city": "Varsóvia",
+   "country": "Polônia",
+   "format": "presencial",
+   "category": "Ofensiva & Pesquisa",
+   "type": "conferencia",
+   "description": "Pesquisa de vulnerabilidades e segurança ofensiva.",
+   "url": "https://omhconf.pl/",
+   "source": "developers.events",
+   "status": "DIVULGADO",
+   "id": "3395d03c8363"
   },
   {
    "name": "IT Security Summit Munich",

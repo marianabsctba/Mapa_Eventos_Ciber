@@ -514,6 +514,18 @@ URL:https://www.diadainternetsegura.org.br
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:0a5e7fcedbb3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:C3S 2027 - Cyber Security & Sovereignty Summit
+LOCATION:Online\, Online
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://tech-riders.de/cybersecurity-sovereignty-summit-c3s-online/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d959b709d8a5@cyber-agenda
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270217
@@ -621,6 +633,19 @@ LOCATION:Park City\, Estados Unidos
 DESCRIPTION:Conferência de segurança da informação. Situação: divul
  gado.
 URL:http://aprescyber.com
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17bbc2c81d87@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Cyber Resilience & Recovery Summit 2027
+LOCATION:Online\, Online
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://www.securitysummits.com/event/ransomware-resilience-recovery-
+ summit/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1559,6 +1584,18 @@ URL:https://www.first.org/conference/firstcti27/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:03baa33c1566@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270423
+SUMMARY:QA&TEST Safety & Cybersecurity 2027
+LOCATION:Madri\, Espanha
+DESCRIPTION:Conferência de segurança da informação. Situação: divul
+ gado.
+URL:https://safety.qatest.org/?lang=en
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e6ca67c69e51@cyber-agenda
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270423
@@ -2108,6 +2145,18 @@ LOCATION:Kristiansand\, Noruega
 DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
  ing. Situação: divulgado.
 URL:https://bsides.org/event/bsideskristiansand-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fab8e86e3540@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:BSides Buffalo
+LOCATION:Buffalo\, Estados Unidos
+DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
+ ing. Situação: divulgado.
+URL:https://www.bsidesbuffalo.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2664,6 +2713,18 @@ URL:https://www.sacmat.org/2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4bdf38ed13c7@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270723
+SUMMARY:QRS 2027 - Software Quality\, Reliability\, and Security
+LOCATION:Paris\, França
+DESCRIPTION:Segurança de aplicações e desenvolvimento seguro. Situaç
+ ão: divulgado.
+URL:https://qrs27.techconf.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5079d759b6b5@cyber-agenda
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270720
@@ -3203,6 +3264,18 @@ LOCATION:Ottawa\, Canadá
 DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
  ing. Situação: divulgado.
 URL:https://www.bsidesottawa.ca/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3395d03c8363@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Oh My Hack 2027
+LOCATION:Varsóvia\, Polônia
+DESCRIPTION:Pesquisa de vulnerabilidades e segurança ofensiva. Situaçã
+ o: divulgado.
+URL:https://omhconf.pl/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
