@@ -87,7 +87,7 @@ class Arquivos(unittest.TestCase):
         nomes = {p["nome"] for p in __import__("json").loads((u.RAIZ / "dados/paises.json").read_text("utf-8"))}
         for e in eventos:
             self.assertLessEqual(e["start"], e["end"], e["name"])
-            self.assertIn(e["country"], nomes, e["name"])
+            self.assertIn(e["country"], nomes | {"Online"}, e["name"])
             self.assertTrue(e["url"].startswith("http"), e["name"])
         self.assertTrue(radar)
 

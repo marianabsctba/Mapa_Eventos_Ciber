@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:53:47+00:00",
+ "updated_at": "2026-12-22T12:14:27+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -1783,6 +1783,22 @@
    "id": "dbf90a28c1b1"
   },
   {
+   "type": "conferencia",
+   "source": "Curadoria",
+   "name": "Netuno Meeting: Data Protection Talks 2027",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "Privacidade",
+   "description": "Encontro online e gratuito sobre o que a IA muda em programas de proteção de dados.",
+   "url": "https://www.sympla.com.br/evento-online/netuno-meeting-data-protection-talks-2027-o-que-a-ia-muda-no-seu-programa-de-protecao-de-dados/3677356",
+   "verified": true,
+   "status": "CONFIRMADO",
+   "id": "7fad01ef6514"
+  },
+  {
    "name": "Rawstrix CTF 2027",
    "start": "2027-01-26",
    "end": "2027-01-27",
@@ -1969,6 +1985,23 @@
    "source": "CFP Time",
    "status": "DIVULGADO",
    "id": "55e2d289a1be"
+  },
+  {
+   "type": "ctf",
+   "source": "Curadoria",
+   "name": "PabloCTF 2027",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "city": "Ribeirão Preto",
+   "country": "Brasil",
+   "format": "híbrido",
+   "category": "CTF",
+   "description": "CTF híbrido para iniciantes e intermediários, individual ou em equipes de até três pessoas.",
+   "url": "https://submitly.com.br/evento/pabloctf-2027-ctf-hibrido-da-pablocybersec-presencial-e-online",
+   "uf": "SP",
+   "verified": true,
+   "status": "CONFIRMADO",
+   "id": "4862490f532d"
   },
   {
    "name": "Bangalore 2027 FIRST Technical Colloquium",
@@ -3386,6 +3419,23 @@
    "id": "da49cf1df6d0"
   },
   {
+   "type": "conferencia",
+   "source": "Curadoria",
+   "name": "Fórum de Proteção de Dados do Interior Paulista (6ª edição)",
+   "start": "2027-04-15",
+   "end": "2027-04-15",
+   "city": "Ribeirão Preto",
+   "country": "Brasil",
+   "format": "presencial",
+   "category": "Privacidade",
+   "description": "Encontro sobre segurança cibernética, privacidade e inteligência artificial.",
+   "url": "https://www.sympla.com.br/evento/6o-forum-de-protecao-de-dados-do-interior-paulista/3634114",
+   "uf": "SP",
+   "verified": true,
+   "status": "CONFIRMADO",
+   "id": "22454322e34a"
+  },
+  {
    "name": "BSides Idaho Falls",
    "start": "2027-04-16",
    "end": "2027-04-17",
@@ -3496,6 +3546,25 @@
    "source": "Security BSides",
    "status": "DIVULGADO",
    "id": "dd3a761f6ddf"
+  },
+  {
+   "type": "conferencia",
+   "source": "Curadoria",
+   "name": "FortalSec 2027",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "city": "Fortaleza",
+   "country": "Brasil",
+   "format": "presencial",
+   "category": "Comunidade",
+   "description": "Evento da comunidade de cibersegurança de Fortaleza, com trilhas técnica e de gestão.",
+   "url": "https://www.fortalsec.com/",
+   "uf": "CE",
+   "a_confirmar": true,
+   "note": "Data indicada pela comunidade; confirme no site oficial.",
+   "verified": false,
+   "status": "DATA A CONFIRMAR",
+   "id": "9dbdcc336467"
   },
   {
    "name": "2027 Peak Incident Response TC",
@@ -3669,6 +3738,23 @@
    "cfp_until": "2027-02-28",
    "status": "DIVULGADO",
    "id": "8213d66f98c1"
+  },
+  {
+   "type": "conferencia",
+   "source": "Curadoria",
+   "name": "IAM Tech Day 2027",
+   "start": "2027-05-05",
+   "end": "2027-05-06",
+   "city": "São Paulo",
+   "country": "Brasil",
+   "format": "presencial",
+   "category": "Identidade & Acesso",
+   "description": "Encontro dedicado a gestão de identidades e acessos, com fraude, MFA e acesso privilegiado.",
+   "url": "https://www.sympla.com.br/evento/iam-tech-day-2027/3582863",
+   "uf": "SP",
+   "verified": true,
+   "status": "CONFIRMADO",
+   "id": "24b2e284f7a3"
   },
   {
    "name": "BSides Kerala",
@@ -3896,6 +3982,23 @@
    "source": "Security Deadlines",
    "status": "DIVULGADO",
    "id": "3ff4e5a3974a"
+  },
+  {
+   "type": "academico",
+   "source": "Curadoria",
+   "name": "SBRC 2027",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "city": "Foz do Iguaçu",
+   "country": "Brasil",
+   "format": "presencial",
+   "category": "Pesquisa acadêmica",
+   "description": "45º Simpósio Brasileiro de Redes de Computadores e Sistemas Distribuídos, da SBC.",
+   "url": "https://sbrc.sbc.org.br/2027/",
+   "uf": "PR",
+   "verified": true,
+   "status": "CONFIRMADO",
+   "id": "36e32c0392cf"
   },
   {
    "name": "BSides Białystok",
@@ -5216,6 +5319,25 @@
    "source": "Security Deadlines",
    "status": "DIVULGADO",
    "id": "fee7d386c639"
+  },
+  {
+   "type": "conferencia",
+   "source": "Curadoria",
+   "name": "Congresso da Cidadania Digital 2027",
+   "start": "2027-09-14",
+   "end": "2027-09-16",
+   "city": "Brasília",
+   "country": "Brasil",
+   "format": "presencial",
+   "category": "Identidade & Acesso",
+   "description": "Congresso sobre identificação digital, segurança e criptografia pós-quântica.",
+   "url": "https://cryptoid.com.br/eventos-de-tecnologia/congresso-cidadania-digital-2027-brasilia/",
+   "uf": "DF",
+   "a_confirmar": true,
+   "note": "Data divulgada pelo portal Crypto ID; falta a página oficial da edição.",
+   "verified": false,
+   "status": "DATA A CONFIRMAR",
+   "id": "4f4b186ac0b7"
   },
   {
    "name": "Mind The Sec 2027",

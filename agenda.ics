@@ -245,6 +245,20 @@ URL:https://uasc.cc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7fad01ef6514@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Netuno Meeting: Data Protection Talks 2027
+LOCATION:Online\, Online
+DESCRIPTION:Encontro online e gratuito sobre o que a IA muda em programas
+  de proteção de dados. Situação: confirmado.
+URL:https://www.sympla.com.br/evento-online/netuno-meeting-data-protectio
+ n-talks-2027-o-que-a-ia-muda-no-seu-programa-de-protecao-de-dados/367735
+ 6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3519d1dd9b0c@cyber-agenda
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270126
@@ -388,6 +402,19 @@ LOCATION:Washington\, Estados Unidos
 DESCRIPTION:Conferência de segurança da informação. Situação: divul
  gado.
 URL:https://www.districtcon.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4862490f532d@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:PabloCTF 2027
+LOCATION:Ribeirão Preto\, SP\, Brasil
+DESCRIPTION:CTF híbrido para iniciantes e intermediários\, individual o
+ u em equipes de até três pessoas. Situação: confirmado.
+URL:https://submitly.com.br/evento/pabloctf-2027-ctf-hibrido-da-pablocybe
+ rsec-presencial-e-online
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1471,6 +1498,19 @@ URL:https://spanarena.eu
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:22454322e34a@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Fórum de Proteção de Dados do Interior Paulista (6ª edição)
+LOCATION:Ribeirão Preto\, SP\, Brasil
+DESCRIPTION:Encontro sobre segurança cibernética\, privacidade e inteli
+ gência artificial. Situação: confirmado.
+URL:https://www.sympla.com.br/evento/6o-forum-de-protecao-de-dados-do-int
+ erior-paulista/3634114
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9ca8bec3c159@cyber-agenda
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270416
@@ -1552,6 +1592,18 @@ LOCATION:Kansas City\, Estados Unidos
 DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
  ing. Situação: divulgado.
 URL:http://www.bsideskc.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9dbdcc336467@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:FortalSec 2027
+LOCATION:Fortaleza\, CE\, Brasil
+DESCRIPTION:Evento da comunidade de cibersegurança de Fortaleza\, com tr
+ ilhas técnica e de gestão. Situação: data a confirmar.
+URL:https://www.fortalsec.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1684,6 +1736,18 @@ LOCATION:Porto\, Portugal
 DESCRIPTION:Conferência comunitária\, com palestras técnicas e network
  ing. Situação: divulgado.
 URL:https://bsidesporto.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24b2e284f7a3@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:IAM Tech Day 2027
+LOCATION:São Paulo\, SP\, Brasil
+DESCRIPTION:Encontro dedicado a gestão de identidades e acessos\, com fr
+ aude\, MFA e acesso privilegiado. Situação: confirmado.
+URL:https://www.sympla.com.br/evento/iam-tech-day-2027/3582863
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1851,6 +1915,18 @@ LOCATION:San Sebastian\, Espanha
 DESCRIPTION:International Workshop on Secure\, Accountable\, and Verifiab
  le Machine Learning Situação: divulgado.
 URL:https://conf.researchr.org/home/icst-2027/safe-ml-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36e32c0392cf@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270522
+SUMMARY:SBRC 2027
+LOCATION:Foz do Iguaçu\, PR\, Brasil
+DESCRIPTION:45º Simpósio Brasileiro de Redes de Computadores e Sistemas
+  Distribuídos\, da SBC. Situação: confirmado.
+URL:https://sbrc.sbc.org.br/2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2859,6 +2935,19 @@ LOCATION:Viena\, Áustria
 DESCRIPTION:European Symposium on Research in Computer Security Situaçã
  o: divulgado.
 URL:https://www.esorics2027.org/call-for/papers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f4b186ac0b7@cyber-agenda
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270917
+SUMMARY:Congresso da Cidadania Digital 2027
+LOCATION:Brasília\, DF\, Brasil
+DESCRIPTION:Congresso sobre identificação digital\, segurança e cripto
+ grafia pós-quântica. Situação: data a confirmar.
+URL:https://cryptoid.com.br/eventos-de-tecnologia/congresso-cidadania-dig
+ ital-2027-brasilia/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
