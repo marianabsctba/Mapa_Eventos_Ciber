@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:51:23+00:00",
+ "updated_at": "2026-12-23T15:46:39+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -22,13 +22,13 @@
   {
    "name": "Security Deadlines",
    "url": "https://sec-deadlines.github.io/",
-   "events": 67,
+   "events": 69,
    "ok": true
   },
   {
    "name": "IACR",
    "url": "https://iacr.org/events/",
-   "events": 25,
+   "events": 26,
    "ok": true
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "CTFtime",
    "url": "https://ctftime.org/",
-   "events": 28,
+   "events": 30,
    "ok": true
   }
  ],
@@ -1927,6 +1927,21 @@
    "id": "15ac5cab44ac"
   },
   {
+   "name": "B3alth Cyber Warfare 2027",
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "CTF",
+   "type": "ctf",
+   "description": "Competição de captura de bandeira. Aberto a todos.",
+   "url": "https://warfare.b3alth.space/",
+   "source": "CTFtime",
+   "status": "DIVULGADO",
+   "id": "f7b1308202da"
+  },
+  {
    "name": "BITSCTF 2027",
    "start": "2027-02-05",
    "end": "2027-02-07",
@@ -2328,6 +2343,21 @@
    "source": "Security BSides",
    "status": "DIVULGADO",
    "id": "defd02ea401c"
+  },
+  {
+   "name": "FluffyOtterCTF",
+   "start": "2027-02-26",
+   "end": "2027-02-28",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "CTF",
+   "type": "ctf",
+   "description": "Competição de captura de bandeira. Aberto a todos.",
+   "url": "http://fluffyotterc.tf/",
+   "source": "CTFtime",
+   "status": "DIVULGADO",
+   "id": "90746a854d7c"
   },
   {
    "name": "BSides Monterrey",
@@ -2925,6 +2955,21 @@
    "source": "Security Deadlines",
    "status": "DIVULGADO",
    "id": "fa3df46f08c0"
+  },
+  {
+   "name": "BAR 2027",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "city": "Seul",
+   "country": "Coreia do Sul",
+   "format": "presencial",
+   "category": "Pesquisa acadêmica",
+   "type": "academico",
+   "description": "Workshop on Binary Analysis Research",
+   "url": "https://www.ndss-symposium.org/ndss2027/submissions/cfp-bar/",
+   "source": "Security Deadlines",
+   "status": "DIVULGADO",
+   "id": "4ef73f0a954a"
   },
   {
    "name": "BSides Red Rocks",
@@ -4206,6 +4251,21 @@
    "source": "CFP Time",
    "status": "DIVULGADO",
    "id": "aa326a17b17f"
+  },
+  {
+   "name": "Summer School on Real-World Crypto and Privacy 2027",
+   "start": "2027-05-30",
+   "end": "2027-06-04",
+   "city": "Petrčane",
+   "country": "Croácia",
+   "format": "presencial",
+   "category": "Criptografia",
+   "type": "academico",
+   "description": "Pesquisa e aplicação de criptografia.",
+   "url": "https://summerschool-croatia.cs.ru.nl/2027/",
+   "source": "IACR",
+   "status": "DIVULGADO",
+   "id": "83856f5875d6"
   },
   {
    "type": "conferencia",
