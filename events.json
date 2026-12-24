@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:46:39+00:00",
+ "updated_at": "2026-12-24T15:41:48+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -40,7 +40,7 @@
   {
    "name": "developers.events",
    "url": "https://developers.events/",
-   "events": 59,
+   "events": 61,
    "ok": true
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "CTFtime",
    "url": "https://ctftime.org/",
-   "events": 30,
+   "events": 32,
    "ok": true
   }
  ],
@@ -1511,6 +1511,21 @@
    "id": "feccf6c9b399"
   },
   {
+   "name": "RE:UN10N CTF - Expedition Version",
+   "start": "2026-12-25",
+   "end": "2026-12-26",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "CTF",
+   "type": "ctf",
+   "description": "Competição de captura de bandeira. Consulte as regras.",
+   "url": "https://reun10n.2026.ctf.onl/",
+   "source": "CTFtime",
+   "status": "DIVULGADO",
+   "id": "041e038395b5"
+  },
+  {
    "name": "BYPASS CTF 2026–27 Qualifiers",
    "start": "2026-12-26",
    "end": "2026-12-27",
@@ -1571,6 +1586,21 @@
    "id": "52085ecd504f"
   },
   {
+   "name": "RedRoom",
+   "start": "2026-12-30",
+   "end": "2026-12-31",
+   "city": "Sousse",
+   "country": "Tunísia",
+   "format": "presencial",
+   "category": "CTF",
+   "type": "ctf",
+   "description": "Competição de captura de bandeira. Consulte as regras.",
+   "url": "https://red-room-website.vercel.app/",
+   "source": "CTFtime",
+   "status": "DIVULGADO",
+   "id": "3e2320b6ca3d"
+  },
+  {
    "name": "GaianSpace Perihelion CTF 2027",
    "start": "2027-01-02",
    "end": "2027-01-03",
@@ -1584,21 +1614,6 @@
    "source": "CTFtime",
    "status": "DIVULGADO",
    "id": "874088df8e2b"
-  },
-  {
-   "name": "BearcatCTF 2027",
-   "start": "2027-01-06",
-   "end": "2027-01-07",
-   "city": "Online",
-   "country": "Online",
-   "format": "online",
-   "category": "CTF",
-   "type": "ctf",
-   "description": "Competição de captura de bandeira. Aberto a todos.",
-   "url": "https://bearcatctf.io/",
-   "source": "CTFtime",
-   "status": "DIVULGADO",
-   "id": "131d6e2b354d"
   },
   {
    "name": "UofTCTF 2027",
@@ -1704,6 +1719,21 @@
    "source": "CTFtime",
    "status": "DIVULGADO",
    "id": "92364960a6fc"
+  },
+  {
+   "name": "KnightCTF 2027",
+   "start": "2027-01-20",
+   "end": "2027-01-21",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "CTF",
+   "type": "ctf",
+   "description": "Competição de captura de bandeira. Aberto a todos.",
+   "url": "https://2027.knightctf.com/",
+   "source": "CTFtime",
+   "status": "DIVULGADO",
+   "id": "88e624e3caac"
   },
   {
    "name": "Intro ao Car Hacking - Como é possivel fazer do carro o seu Joystick",
@@ -3562,6 +3592,21 @@
    "id": "1da677d1ca19"
   },
   {
+   "name": "Digital Trust Forum 2027",
+   "start": "2027-04-20",
+   "end": "2027-04-20",
+   "city": "The Hague",
+   "country": "Países Baixos",
+   "format": "presencial",
+   "category": "Cibersegurança",
+   "type": "conferencia",
+   "description": "Conferência de segurança da informação.",
+   "url": "https://digitaltrustforum.eu/",
+   "source": "developers.events",
+   "status": "DIVULGADO",
+   "id": "0df874546600"
+  },
+  {
    "name": "2027 Cyber Threat Intelligence Conference",
    "start": "2027-04-21",
    "end": "2027-04-23",
@@ -5367,6 +5412,21 @@
    "source": "Security Deadlines",
    "status": "DIVULGADO",
    "id": "388672ab627f"
+  },
+  {
+   "name": "QS Barcamp 2027",
+   "start": "2027-09-03",
+   "end": "2027-09-04",
+   "city": "Hamburg",
+   "country": "Alemanha",
+   "format": "presencial",
+   "category": "Cibersegurança",
+   "type": "conferencia",
+   "description": "Conferência de segurança da informação.",
+   "url": "https://www.qs-barcamp.de/",
+   "source": "developers.events",
+   "status": "DIVULGADO",
+   "id": "56ea504238f1"
   },
   {
    "name": "CHES 2027",
