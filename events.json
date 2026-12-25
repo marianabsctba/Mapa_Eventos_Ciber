@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:41:48+00:00",
+ "updated_at": "2026-12-25T15:42:20+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -70,7 +70,7 @@
   {
    "name": "CTFtime",
    "url": "https://ctftime.org/",
-   "events": 32,
+   "events": 30,
    "ok": true
   }
  ],
@@ -1481,7 +1481,7 @@
    "id": "6708c0b2335a"
   },
   {
-   "name": "idktheCTF 2026",
+   "name": "idktheCTF 2026 [$40,000 in prizes!]",
    "start": "2026-12-25",
    "end": "2026-12-28",
    "city": "Online",
@@ -1493,37 +1493,7 @@
    "url": "http://ctf.idktheflag.sh/",
    "source": "CTFtime",
    "status": "DIVULGADO",
-   "id": "c9d054c76761"
-  },
-  {
-   "name": "Operacion Carbon 2026",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "city": "Online",
-   "country": "Online",
-   "format": "online",
-   "category": "CTF",
-   "type": "ctf",
-   "description": "Competição de captura de bandeira. Individual.",
-   "url": "https://operacioncarbon.elhackeretico.com/",
-   "source": "CTFtime",
-   "status": "DIVULGADO",
-   "id": "feccf6c9b399"
-  },
-  {
-   "name": "RE:UN10N CTF - Expedition Version",
-   "start": "2026-12-25",
-   "end": "2026-12-26",
-   "city": "Online",
-   "country": "Online",
-   "format": "online",
-   "category": "CTF",
-   "type": "ctf",
-   "description": "Competição de captura de bandeira. Consulte as regras.",
-   "url": "https://reun10n.2026.ctf.onl/",
-   "source": "CTFtime",
-   "status": "DIVULGADO",
-   "id": "041e038395b5"
+   "id": "d6a90a267094"
   },
   {
    "name": "BYPASS CTF 2026–27 Qualifiers",
@@ -1571,7 +1541,7 @@
    "id": "8dbd157e8fbf"
   },
   {
-   "name": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
+   "name": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
    "start": "2026-12-29",
    "end": "2026-12-31",
    "city": "Online",
@@ -1583,7 +1553,7 @@
    "url": "https://voidteamjo.com/",
    "source": "CTFtime",
    "status": "DIVULGADO",
-   "id": "52085ecd504f"
+   "id": "84e59d5ed408"
   },
   {
    "name": "RedRoom",
