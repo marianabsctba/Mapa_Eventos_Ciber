@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T15:42:20+00:00",
+ "updated_at": "2026-12-26T14:53:27+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -70,7 +70,7 @@
   {
    "name": "CTFtime",
    "url": "https://ctftime.org/",
-   "events": 30,
+   "events": 31,
    "ok": true
   }
  ],
@@ -1481,36 +1481,6 @@
    "id": "6708c0b2335a"
   },
   {
-   "name": "idktheCTF 2026 [$40,000 in prizes!]",
-   "start": "2026-12-25",
-   "end": "2026-12-28",
-   "city": "Online",
-   "country": "Online",
-   "format": "online",
-   "category": "CTF",
-   "type": "ctf",
-   "description": "Competição de captura de bandeira. Aberto a todos.",
-   "url": "http://ctf.idktheflag.sh/",
-   "source": "CTFtime",
-   "status": "DIVULGADO",
-   "id": "d6a90a267094"
-  },
-  {
-   "name": "BYPASS CTF 2026–27 Qualifiers",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "city": "Online",
-   "country": "Online",
-   "format": "online",
-   "category": "CTF",
-   "type": "ctf",
-   "description": "Competição de captura de bandeira. Aberto a todos.",
-   "url": "https://unstop.com/o/Yj1aRyi",
-   "source": "CTFtime",
-   "status": "DIVULGADO",
-   "id": "e26d6d0f6fc6"
-  },
-  {
    "name": "pothloe CTF 2026",
    "start": "2026-12-27",
    "end": "2026-12-29",
@@ -1704,6 +1674,21 @@
    "source": "CTFtime",
    "status": "DIVULGADO",
    "id": "88e624e3caac"
+  },
+  {
+   "name": "LNMHACKS CTF 2027",
+   "start": "2027-01-21",
+   "end": "2027-01-23",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "CTF",
+   "type": "ctf",
+   "description": "Competição de captura de bandeira. Aberto a todos.",
+   "url": "https://lnmhacks.live/",
+   "source": "CTFtime",
+   "status": "DIVULGADO",
+   "id": "b8ec44b29a07"
   },
   {
    "name": "Intro ao Car Hacking - Como é possivel fazer do carro o seu Joystick",
@@ -2204,6 +2189,21 @@
    "source": "Security BSides",
    "status": "DIVULGADO",
    "id": "4f8df89e9097"
+  },
+  {
+   "name": "HackYCTF 2027",
+   "start": "2027-02-19",
+   "end": "2027-02-20",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "CTF",
+   "type": "ctf",
+   "description": "Competição de captura de bandeira. Individual.",
+   "url": "https://ctf.hackyc.cc/",
+   "source": "CTFtime",
+   "status": "DIVULGADO",
+   "id": "444354c9735b"
   },
   {
    "name": "LA CTF 2027",
@@ -3032,6 +3032,21 @@
    "source": "developers.events",
    "status": "DIVULGADO",
    "id": "fc5699d8791c"
+  },
+  {
+   "name": "VolgaCTF 2027 Qualifier",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "city": "Online",
+   "country": "Online",
+   "format": "online",
+   "category": "CTF",
+   "type": "ctf",
+   "description": "Competição de captura de bandeira. Aberto a todos.",
+   "url": "https://volgactf.ru/en/volgactf-2027/qualifier/",
+   "source": "CTFtime",
+   "status": "DIVULGADO",
+   "id": "e567771d0bb0"
   },
   {
    "name": "BSidesSGF",
