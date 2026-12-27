@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T14:53:27+00:00",
+ "updated_at": "2026-12-27T15:19:01+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -40,7 +40,7 @@
   {
    "name": "developers.events",
    "url": "https://developers.events/",
-   "events": 61,
+   "events": 62,
    "ok": true
   },
   {
@@ -2518,6 +2518,23 @@
    "source": "developers.events",
    "status": "DIVULGADO",
    "id": "9ebb688581d7"
+  },
+  {
+   "name": "ThunderSec",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "city": "Mesa",
+   "country": "Estados Unidos",
+   "format": "presencial",
+   "category": "Cibersegurança",
+   "type": "conferencia",
+   "description": "Conferência de segurança da informação.",
+   "url": "https://partiful.com/e/g9mjemlXTSVuGhAE6U3k?c=Nujy62su",
+   "cfp_url": "https://sessionize.com/thundersec/",
+   "cfp_until": "2027-02-15",
+   "source": "developers.events",
+   "status": "DIVULGADO",
+   "id": "e5effd93fd24"
   },
   {
    "name": "SPAIML 2027",
