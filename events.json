@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T15:19:01+00:00",
+ "updated_at": "2026-12-28T18:59:12+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -28,13 +28,13 @@
   {
    "name": "IACR",
    "url": "https://iacr.org/events/",
-   "events": 26,
-   "ok": true
+   "events": 14,
+   "ok": false
   },
   {
    "name": "Security BSides",
    "url": "https://bsides.org/events/",
-   "events": 59,
+   "events": 60,
    "ok": true
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "CTFtime",
    "url": "https://ctftime.org/",
-   "events": 31,
+   "events": 29,
    "ok": true
   }
  ],
@@ -1479,36 +1479,6 @@
    "verified": true,
    "status": "ENCERRADO",
    "id": "6708c0b2335a"
-  },
-  {
-   "name": "pothloe CTF 2026",
-   "start": "2026-12-27",
-   "end": "2026-12-29",
-   "city": "Online",
-   "country": "Online",
-   "format": "online",
-   "category": "CTF",
-   "type": "ctf",
-   "description": "Competição de captura de bandeira. Aberto a todos.",
-   "url": "https://pothloe.cc/",
-   "source": "CTFtime",
-   "status": "DIVULGADO",
-   "id": "5065dbc375f7"
-  },
-  {
-   "name": "AutoReply CTF 2026",
-   "start": "2026-12-28",
-   "end": "2026-12-29",
-   "city": "Online",
-   "country": "Online",
-   "format": "online",
-   "category": "CTF",
-   "type": "ctf",
-   "description": "Competição de captura de bandeira. Individual.",
-   "url": "https://autoreplypro.xyz/",
-   "source": "CTFtime",
-   "status": "DIVULGADO",
-   "id": "8dbd157e8fbf"
   },
   {
    "name": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
@@ -5914,6 +5884,21 @@
    "source": "Confs.tech",
    "status": "DIVULGADO",
    "id": "cbbf90557f54"
+  },
+  {
+   "name": "BSides London",
+   "start": "2027-12-11",
+   "end": "2027-12-11",
+   "city": "Londres",
+   "country": "Reino Unido",
+   "format": "presencial",
+   "category": "Comunidade",
+   "type": "conferencia",
+   "description": "Conferência comunitária, com palestras técnicas e networking.",
+   "url": "https://bsides.london/",
+   "source": "Security BSides",
+   "status": "DIVULGADO",
+   "id": "6fc41f16f1c3"
   },
   {
    "name": "Asiacrypt 2027",
