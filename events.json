@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T18:59:12+00:00",
+ "updated_at": "2026-12-29T16:30:37+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -22,7 +22,7 @@
   {
    "name": "Security Deadlines",
    "url": "https://sec-deadlines.github.io/",
-   "events": 69,
+   "events": 70,
    "ok": true
   },
   {
@@ -34,13 +34,13 @@
   {
    "name": "Security BSides",
    "url": "https://bsides.org/events/",
-   "events": 60,
+   "events": 62,
    "ok": true
   },
   {
    "name": "developers.events",
    "url": "https://developers.events/",
-   "events": 62,
+   "events": 63,
    "ok": true
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "CTFtime",
    "url": "https://ctftime.org/",
-   "events": 29,
+   "events": 28,
    "ok": true
   }
  ],
@@ -1481,21 +1481,6 @@
    "id": "6708c0b2335a"
   },
   {
-   "name": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
-   "start": "2026-12-29",
-   "end": "2026-12-31",
-   "city": "Online",
-   "country": "Online",
-   "format": "online",
-   "category": "CTF",
-   "type": "ctf",
-   "description": "Competição de captura de bandeira. Aberto a todos.",
-   "url": "https://voidteamjo.com/",
-   "source": "CTFtime",
-   "status": "DIVULGADO",
-   "id": "84e59d5ed408"
-  },
-  {
    "name": "RedRoom",
    "start": "2026-12-30",
    "end": "2026-12-31",
@@ -1659,6 +1644,23 @@
    "source": "CTFtime",
    "status": "DIVULGADO",
    "id": "b8ec44b29a07"
+  },
+  {
+   "name": "We Shield Cyber 2026",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "city": "Dhulikhel",
+   "country": "Nepal",
+   "format": "presencial",
+   "category": "Cibersegurança",
+   "type": "conferencia",
+   "description": "Conferência de segurança da informação.",
+   "url": "https://wsc.kucc.ku.edu.np",
+   "cfp_url": "https://sessionize.com/weshieldcyber2026/",
+   "cfp_until": "2027-01-16",
+   "source": "developers.events",
+   "status": "DIVULGADO",
+   "id": "0c3e9bb67cc3"
   },
   {
    "name": "Intro ao Car Hacking - Como é possivel fazer do carro o seu Joystick",
@@ -3006,7 +3008,7 @@
    "id": "8c96a88a3b72"
   },
   {
-   "name": "BSides San Diego 2027",
+   "name": "BSides San Diego",
    "start": "2027-03-27",
    "end": "2027-03-27",
    "city": "San Diego",
@@ -3016,7 +3018,7 @@
    "type": "conferencia",
    "description": "Conferência comunitária, com palestras técnicas e networking.",
    "url": "https://www.bsidessd.org/",
-   "source": "developers.events",
+   "source": "Security BSides",
    "status": "DIVULGADO",
    "id": "fc5699d8791c"
   },
@@ -4418,6 +4420,21 @@
    "id": "399bc732dbf1"
   },
   {
+   "name": "BSides Vancouver",
+   "start": "2027-06-07",
+   "end": "2027-06-07",
+   "city": "Vancouver",
+   "country": "Canadá",
+   "format": "presencial",
+   "category": "Comunidade",
+   "type": "conferencia",
+   "description": "Conferência comunitária, com palestras técnicas e networking.",
+   "url": "https://www.bsidesvancouver.com/",
+   "source": "Security BSides",
+   "status": "DIVULGADO",
+   "id": "2421d819ee46"
+  },
+  {
    "name": "SAIS 2027",
    "start": "2027-06-07",
    "end": "2027-06-08",
@@ -4761,6 +4778,21 @@
    "cfp_until": "2027-01-29",
    "status": "CONFIRMADO",
    "id": "deeba1ada984"
+  },
+  {
+   "name": "TDI 2027",
+   "start": "2027-06-21",
+   "end": "2027-06-21",
+   "city": "Edimburgo",
+   "country": "Reino Unido",
+   "format": "presencial",
+   "category": "IAM & Zero Trust",
+   "type": "academico",
+   "description": "International Workshop on Trends in Digital Identity",
+   "url": "https://st.fbk.eu/events/TDI2027/",
+   "source": "Security Deadlines",
+   "status": "DIVULGADO",
+   "id": "4170ff09800c"
   },
   {
    "name": "BSides Ume",
