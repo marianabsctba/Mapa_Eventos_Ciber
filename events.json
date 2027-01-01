@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T16:23:07+00:00",
+ "updated_at": "2027-01-01T16:39:57+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -28,7 +28,7 @@
   {
    "name": "IACR",
    "url": "https://iacr.org/events/",
-   "events": 26,
+   "events": 31,
    "ok": true
   },
   {
@@ -1481,6 +1481,21 @@
    "id": "6708c0b2335a"
   },
   {
+   "name": "7th Workshop on Artificial Intelligence and Cryptography",
+   "start": "2026-12-23",
+   "end": "2027-04-10",
+   "city": "Eindhoven",
+   "country": "Países Baixos",
+   "format": "presencial",
+   "category": "Criptografia",
+   "type": "academico",
+   "description": "Pesquisa e aplicação de criptografia.",
+   "url": "https://aicrypt.org/2027",
+   "source": "IACR",
+   "status": "DIVULGADO",
+   "id": "84650444156a"
+  },
+  {
    "name": "GaianSpace Perihelion CTF 2027",
    "start": "2027-01-02",
    "end": "2027-01-03",
@@ -2767,8 +2782,6 @@
    "description": "Conferência comunitária, com palestras técnicas e networking.",
    "url": "https://bsidesroc.com/",
    "source": "Security BSides",
-   "cfp_url": "https://sessionize.com/bsides-rocket-city2007/",
-   "cfp_until": "2026-12-31",
    "status": "DIVULGADO",
    "id": "a7f67f3b3762"
   },
@@ -3222,8 +3235,6 @@
    "type": "conferencia",
    "description": "Conferência comunitária, com palestras técnicas e networking.",
    "url": "https://sessionize.com/bsidesok-2027/",
-   "cfp_url": "https://sessionize.com/bsidesok-2027/",
-   "cfp_until": "2026-12-31",
    "source": "developers.events",
    "status": "DIVULGADO",
    "id": "6ee99ba824eb"
@@ -3316,8 +3327,6 @@
    "description": "Conferência comunitária, com palestras técnicas e networking.",
    "url": "http://www.bsidesprg.cz/",
    "source": "Security BSides",
-   "cfp_url": "https://cfp.bsidesprg.cz/2027/submit/",
-   "cfp_until": "2026-12-31",
    "status": "DIVULGADO",
    "id": "a837af4f902d"
   },
@@ -4965,6 +4974,21 @@
    "source": "Security Deadlines",
    "status": "DIVULGADO",
    "id": "4e805b9d4f19"
+  },
+  {
+   "name": "IEEE International Congress on SERVICES 2027",
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "city": "Abu Dhabi",
+   "country": "Emirados Árabes Unidos",
+   "format": "presencial",
+   "category": "Pesquisa acadêmica",
+   "type": "academico",
+   "description": "Conferência acadêmica com artigos revisados por pares.",
+   "url": "https://services.conferences.computer.org/2027/",
+   "source": "IACR",
+   "status": "DIVULGADO",
+   "id": "a5d8e86e7740"
   },
   {
    "name": "ACISP 2027",
