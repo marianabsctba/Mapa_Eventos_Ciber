@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T16:39:57+00:00",
+ "updated_at": "2027-01-02T15:18:11+00:00",
  "sources": [
   {
    "name": "Agenda Infosec BR",
@@ -22,7 +22,7 @@
   {
    "name": "Security Deadlines",
    "url": "https://sec-deadlines.github.io/",
-   "events": 70,
+   "events": 71,
    "ok": true
   },
   {
@@ -2517,7 +2517,7 @@
    "format": "presencial",
    "category": "Pesquisa acadêmica",
    "type": "academico",
-   "description": "2nd International Workshop on Security and Privacy-Preserving AI/ML",
+   "description": "International Workshop on Security and Privacy-Preserving AI/ML",
    "url": "https://spaiml.com/2027",
    "source": "Security Deadlines",
    "status": "DIVULGADO",
@@ -3356,8 +3356,6 @@
    "type": "conferencia",
    "description": "Conferência de segurança da informação.",
    "url": "https://www.atlseccon.com",
-   "cfp_url": "https://sessionize.com/atlseccon-2027/",
-   "cfp_until": "2027-01-01",
    "source": "developers.events",
    "status": "DIVULGADO",
    "id": "4b5c4ffd207a"
@@ -4227,7 +4225,7 @@
    "format": "presencial",
    "category": "Pesquisa acadêmica",
    "type": "academico",
-   "description": "2nd International Workshop on Cybersecure, Reliable, and Equitable Smart Agriculture",
+   "description": "International Workshop on Cybersecure, Reliable, and Equitable Smart Agriculture",
    "url": "https://cybersciencelab.com/events/workshop-secure-agro/secure-agro-2027/",
    "source": "Security Deadlines",
    "status": "DIVULGADO",
@@ -4330,6 +4328,21 @@
    "verified": true,
    "status": "CONFIRMADO",
    "id": "83cad437867b"
+  },
+  {
+   "name": "RSSRail 2027",
+   "start": "2027-06-02",
+   "end": "2027-06-04",
+   "city": "Dresden",
+   "country": "Alemanha",
+   "format": "presencial",
+   "category": "Pesquisa acadêmica",
+   "type": "academico",
+   "description": "International Conference on Reliability, Safety, and Security of Railway Systems",
+   "url": "https://rssrail2027.dzsf.de/WebS/RSSRail2027/EN/home_node.html",
+   "source": "Security Deadlines",
+   "status": "DIVULGADO",
+   "id": "537a48efde34"
   },
   {
    "name": "SSTIC",
